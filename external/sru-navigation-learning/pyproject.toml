@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rsl-rl-lib"
+version = "3.1.2+sru.1"
+description = "RSL-RL 3.1.2 with SRU policies and PPO/SPO/MDPO algorithms for visual navigation"
+readme = { file = "README.md", content-type = "text/markdown" }
+license = "BSD-3-Clause"
+requires-python = ">=3.11,<3.12"
+authors = [
+  { name = "Fan Yang", email = "fanyang1@ethz.ch" },
+  { name = "Per Frivik" },
+]
+maintainers = [
+  { name = "Fan Yang", email = "fanyang1@ethz.ch" },
+]
+keywords = ["reinforcement-learning", "robotics", "sru", "visual-navigation"]
+classifiers = [
+  "Programming Language :: Python :: 3.11",
+  "Operating System :: OS Independent",
+]
+dependencies = [
+  "torch>=2.7,<2.8",
+  "torchvision>=0.22,<0.23",
+  "tensordict>=0.7.0",
+  "numpy<2",
+  "GitPython",
+  "onnx>=1.18",
+  "tensorboard",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.11"]
+export = ["onnxscript>=0.5"]
+logging = ["wandb", "neptune"]
+
+[project.urls]
+Homepage = "https://github.com/leggedrobotics/sru-navigation-learning"
+Issues = "https://github.com/leggedrobotics/sru-navigation-learning/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["rsl_rl*"]
+
+[tool.pyright]
+include = ["rsl_rl"]
+typeCheckingMode = "basic"
+pythonVersion = "3.11"
+pythonPlatform = "Linux"
+enableTypeIgnoreComments = true
+reportMissingImports = "none"
+reportMissingModuleSource = "none"
+reportGeneralTypeIssues = "none"
+reportOptionalMemberAccess = "warning"
+reportPrivateUsage = "warning"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"

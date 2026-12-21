@@ -1,0 +1,16 @@
+#usda 1.0
+(
+    defaultPrim = "Room"
+    metersPerUnit = 1
+    upAxis = "Z"
+    subLayers = [@room.usd@]
+)
+
+over "Room"
+{
+    over "four_wheel" (active = false) {}
+    over "four_wheel_01" (active = false) {}
+    over "four_wheel_02" (active = false) {}
+    over "gate" (active = false) {}
+    over "gate_01" (active = false) {}
+}

@@ -1,0 +1,67 @@
+{
+  "grid": {
+    "full_size_m": 40.0,
+    "border_m": 1.0,
+    "cell_size_m": 0.05,
+    "shape": [
+      760,
+      760
+    ],
+    "x_first_center_m": -18.975,
+    "y_first_center_m": 18.975,
+    "row_direction": "-Y",
+    "column_direction": "+X",
+    "grid_is_cell_centered": true,
+    "max_walkable_slope_degrees": 30.0,
+    "erosion_applied": false,
+    "height_triangle_max_error_m": 1.4127880476610954e-08,
+    "visible_surface_cells": 201600,
+    "walkable_cells": 184028,
+    "stair_cells": 0
+  },
+  "source": "scenes/lab_room_compact_spread4e/source/room_furnished.usda",
+  "floor": {
+    "prim": "/Room/Floor",
+    "source_type": "Cube",
+    "role": "floor",
+    "min_m": [
+      -14.0,
+      -9.0,
+      -0.20000000149011612
+    ],
+    "max_m": [
+      14.0,
+      9.0,
+      1.4901161138336505e-09
+    ],
+    "vertex_start": 0,
+    "vertex_count": 8,
+    "face_start": 0,
+    "face_count": 12,
+    "transition_axis": 0,
+    "display_color": [
+      0.6600000262260437,
+      0.7300000190734863,
+      0.7900000214576721
+    ],
+    "original_collision_api": true,
+    "original_collision_enabled": true,
+    "static_collision": true,
+    "collision_added_or_enabled": false,
+    "negative_transform": false,
+    "orientation_flip": false,
+    "winding_repaired_triangles": 0,
+    "watertight": true,
+    "convex_polygons": 6,
+    "concave_polygons": 0
+  },
+  "stairs": [],
+  "transition_axis_meaning": {
+    "0": "none",
+    "1": "X",
+    "2": "Y"
+  },
+  "route_authored": false,
+  "training_started": false,
+  "stair_groups": {}
+}

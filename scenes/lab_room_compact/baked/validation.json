@@ -1,0 +1,25 @@
+{
+  "source_assets_complete": true,
+  "unresolved_assets": [],
+  "all_primitives_watertight": true,
+  "winding_repairs": 0,
+  "grid_triangle_max_error_m": 1.4583724172734236e-08,
+  "surface_method": "highest actual triangle intersection at each XY cell center",
+  "unsupported_geometry_found": false,
+  "grid_erosion_applied": false,
+  "independent_ray_validation": {
+    "algorithm": "Moller-Trumbore; every stair cell plus 512 deterministic other cells",
+    "sample_count": 512,
+    "mismatch_count": 0,
+    "max_height_error_m": 7.735483364967877e-10
+  },
+  "walkable_prim_surfaces": [
+    {
+      "prim": "/Room/Floor",
+      "cells": 44172,
+      "stair_cells": 0,
+      "min_height_m": 1.4901161415892261e-09,
+      "max_height_m": 1.4901161415892261e-09
+    }
+  ]
+}

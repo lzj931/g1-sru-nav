@@ -1,0 +1,2190 @@
+{
+  "task_mode": "avoidance_only",
+  "routes": [],
+  "stair_flights": [],
+  "force_bypass_prims": [
+    "/Room/Furniture/chair_01/Back",
+    "/Room/Furniture/chair_01/Leg_1",
+    "/Room/Furniture/chair_01/Leg_2",
+    "/Room/Furniture/chair_01/Leg_3",
+    "/Room/Furniture/chair_01/Leg_4",
+    "/Room/Furniture/chair_01/Seat",
+    "/Room/Furniture/chair_02/Back",
+    "/Room/Furniture/chair_02/Leg_1",
+    "/Room/Furniture/chair_02/Leg_2",
+    "/Room/Furniture/chair_02/Leg_3",
+    "/Room/Furniture/chair_02/Leg_4",
+    "/Room/Furniture/chair_02/Seat",
+    "/Room/Furniture/chair_03/Back",
+    "/Room/Furniture/chair_03/Leg_1",
+    "/Room/Furniture/chair_03/Leg_2",
+    "/Room/Furniture/chair_03/Leg_3",
+    "/Room/Furniture/chair_03/Leg_4",
+    "/Room/Furniture/chair_03/Seat",
+    "/Room/Furniture/chair_04/Back",
+    "/Room/Furniture/chair_04/Leg_1",
+    "/Room/Furniture/chair_04/Leg_2",
+    "/Room/Furniture/chair_04/Leg_3",
+    "/Room/Furniture/chair_04/Leg_4",
+    "/Room/Furniture/chair_04/Seat",
+    "/Room/Furniture/chair_05/Back",
+    "/Room/Furniture/chair_05/Leg_1",
+    "/Room/Furniture/chair_05/Leg_2",
+    "/Room/Furniture/chair_05/Leg_3",
+    "/Room/Furniture/chair_05/Leg_4",
+    "/Room/Furniture/chair_05/Seat",
+    "/Room/Furniture/chair_06/Back",
+    "/Room/Furniture/chair_06/Leg_1",
+    "/Room/Furniture/chair_06/Leg_2",
+    "/Room/Furniture/chair_06/Leg_3",
+    "/Room/Furniture/chair_06/Leg_4",
+    "/Room/Furniture/chair_06/Seat",
+    "/Room/Furniture/chair_07/Back",
+    "/Room/Furniture/chair_07/Leg_1",
+    "/Room/Furniture/chair_07/Leg_2",
+    "/Room/Furniture/chair_07/Leg_3",
+    "/Room/Furniture/chair_07/Leg_4",
+    "/Room/Furniture/chair_07/Seat",
+    "/Room/Furniture/chair_08/Back",
+    "/Room/Furniture/chair_08/Leg_1",
+    "/Room/Furniture/chair_08/Leg_2",
+    "/Room/Furniture/chair_08/Leg_3",
+    "/Room/Furniture/chair_08/Leg_4",
+    "/Room/Furniture/chair_08/Seat",
+    "/Room/Furniture/chair_09/Back",
+    "/Room/Furniture/chair_09/Leg_1",
+    "/Room/Furniture/chair_09/Leg_2",
+    "/Room/Furniture/chair_09/Leg_3",
+    "/Room/Furniture/chair_09/Leg_4",
+    "/Room/Furniture/chair_09/Seat",
+    "/Room/Furniture/chair_10/Back",
+    "/Room/Furniture/chair_10/Leg_1",
+    "/Room/Furniture/chair_10/Leg_2",
+    "/Room/Furniture/chair_10/Leg_3",
+    "/Room/Furniture/chair_10/Leg_4",
+    "/Room/Furniture/chair_10/Seat",
+    "/Room/Furniture/chair_11/Back",
+    "/Room/Furniture/chair_11/Leg_1",
+    "/Room/Furniture/chair_11/Leg_2",
+    "/Room/Furniture/chair_11/Leg_3",
+    "/Room/Furniture/chair_11/Leg_4",
+    "/Room/Furniture/chair_11/Seat",
+    "/Room/Furniture/chair_12/Back",
+    "/Room/Furniture/chair_12/Leg_1",
+    "/Room/Furniture/chair_12/Leg_2",
+    "/Room/Furniture/chair_12/Leg_3",
+    "/Room/Furniture/chair_12/Leg_4",
+    "/Room/Furniture/chair_12/Seat",
+    "/Room/Furniture/chair_13/Back",
+    "/Room/Furniture/chair_13/Leg_1",
+    "/Room/Furniture/chair_13/Leg_2",
+    "/Room/Furniture/chair_13/Leg_3",
+    "/Room/Furniture/chair_13/Leg_4",
+    "/Room/Furniture/chair_13/Seat",
+    "/Room/Furniture/chair_14/Back",
+    "/Room/Furniture/chair_14/Leg_1",
+    "/Room/Furniture/chair_14/Leg_2",
+    "/Room/Furniture/chair_14/Leg_3",
+    "/Room/Furniture/chair_14/Leg_4",
+    "/Room/Furniture/chair_14/Seat",
+    "/Room/Furniture/chair_15/Back",
+    "/Room/Furniture/chair_15/Leg_1",
+    "/Room/Furniture/chair_15/Leg_2",
+    "/Room/Furniture/chair_15/Leg_3",
+    "/Room/Furniture/chair_15/Leg_4",
+    "/Room/Furniture/chair_15/Seat",
+    "/Room/Furniture/chair_16/Back",
+    "/Room/Furniture/chair_16/Leg_1",
+    "/Room/Furniture/chair_16/Leg_2",
+    "/Room/Furniture/chair_16/Leg_3",
+    "/Room/Furniture/chair_16/Leg_4",
+    "/Room/Furniture/chair_16/Seat",
+    "/Room/Furniture/table_01/Leg_1",
+    "/Room/Furniture/table_01/Leg_2",
+    "/Room/Furniture/table_01/Leg_3",
+    "/Room/Furniture/table_01/Leg_4",
+    "/Room/Furniture/table_01/Top",
+    "/Room/Furniture/table_02/Leg_1",
+    "/Room/Furniture/table_02/Leg_2",
+    "/Room/Furniture/table_02/Leg_3",
+    "/Room/Furniture/table_02/Leg_4",
+    "/Room/Furniture/table_02/Top",
+    "/Room/Furniture/table_03/Leg_1",
+    "/Room/Furniture/table_03/Leg_2",
+    "/Room/Furniture/table_03/Leg_3",
+    "/Room/Furniture/table_03/Leg_4",
+    "/Room/Furniture/table_03/Top",
+    "/Room/Furniture/table_04/Leg_1",
+    "/Room/Furniture/table_04/Leg_2",
+    "/Room/Furniture/table_04/Leg_3",
+    "/Room/Furniture/table_04/Leg_4",
+    "/Room/Furniture/table_04/Top",
+    "/Room/Furniture/table_05/Leg_1",
+    "/Room/Furniture/table_05/Leg_2",
+    "/Room/Furniture/table_05/Leg_3",
+    "/Room/Furniture/table_05/Leg_4",
+    "/Room/Furniture/table_05/Top",
+    "/Room/Furniture/table_06/Leg_1",
+    "/Room/Furniture/table_06/Leg_2",
+    "/Room/Furniture/table_06/Leg_3",
+    "/Room/Furniture/table_06/Leg_4",
+    "/Room/Furniture/table_06/Top",
+    "/Room/Furniture/table_07/Leg_1",
+    "/Room/Furniture/table_07/Leg_2",
+    "/Room/Furniture/table_07/Leg_3",
+    "/Room/Furniture/table_07/Leg_4",
+    "/Room/Furniture/table_07/Top",
+    "/Room/Furniture/table_08/Leg_1",
+    "/Room/Furniture/table_08/Leg_2",
+    "/Room/Furniture/table_08/Leg_3",
+    "/Room/Furniture/table_08/Leg_4",
+    "/Room/Furniture/table_08/Top",
+    "/Room/stair_platform_ramp/Ramp_120cm_slope",
+    "/Room/stair_platform_ramp/Step_20cm",
+    "/Room/stair_platform_ramp/TopPlatform_40cm",
+    "/Room/stair_platform_ramp_extra_01/Ramp_120cm_slope",
+    "/Room/stair_platform_ramp_extra_01/Step_20cm",
+    "/Room/stair_platform_ramp_extra_01/TopPlatform_40cm",
+    "/Room/stair_platform_ramp_extra_02/Ramp_120cm_slope",
+    "/Room/stair_platform_ramp_extra_02/Step_20cm",
+    "/Room/stair_platform_ramp_extra_02/TopPlatform_40cm",
+    "/Room/staircase/Staircase/L1",
+    "/Room/staircase/Staircase/L2",
+    "/Room/staircase/Staircase/L3",
+    "/Room/staircase/Staircase/R1",
+    "/Room/staircase/Staircase/R2",
+    "/Room/staircase/Staircase/R3",
+    "/Room/staircase/Staircase/platformtop",
+    "/Room/staircase_extra_01/Staircase/L1",
+    "/Room/staircase_extra_01/Staircase/L2",
+    "/Room/staircase_extra_01/Staircase/L3",
+    "/Room/staircase_extra_01/Staircase/R1",
+    "/Room/staircase_extra_01/Staircase/R2",
+    "/Room/staircase_extra_01/Staircase/R3",
+    "/Room/staircase_extra_01/Staircase/platformtop",
+    "/Room/staircase_extra_02/Staircase/L1",
+    "/Room/staircase_extra_02/Staircase/L2",
+    "/Room/staircase_extra_02/Staircase/L3",
+    "/Room/staircase_extra_02/Staircase/R1",
+    "/Room/staircase_extra_02/Staircase/R2",
+    "/Room/staircase_extra_02/Staircase/R3",
+    "/Room/staircase_extra_02/Staircase/platformtop",
+    "/Room/Extras/pedestrian_01/Jacket",
+    "/Room/Extras/pedestrian_01/Trousers",
+    "/Room/Extras/pedestrian_01/HeadAndHands",
+    "/Room/Extras/pedestrian_01/HairAndShoes",
+    "/Room/Extras/pedestrian_02/Jacket",
+    "/Room/Extras/pedestrian_02/Trousers",
+    "/Room/Extras/pedestrian_02/HeadAndHands",
+    "/Room/Extras/pedestrian_02/HairAndShoes",
+    "/Room/Extras/pedestrian_03/Jacket",
+    "/Room/Extras/pedestrian_03/Trousers",
+    "/Room/Extras/pedestrian_03/HeadAndHands",
+    "/Room/Extras/pedestrian_03/HairAndShoes",
+    "/Room/Extras/pedestrian_04/Jacket",
+    "/Room/Extras/pedestrian_04/Trousers",
+    "/Room/Extras/pedestrian_04/HeadAndHands",
+    "/Room/Extras/pedestrian_04/HairAndShoes",
+    "/Room/Extras/pedestrian_05/Jacket",
+    "/Room/Extras/pedestrian_05/Trousers",
+    "/Room/Extras/pedestrian_05/HeadAndHands",
+    "/Room/Extras/pedestrian_05/HairAndShoes",
+    "/Room/Extras/pedestrian_06/Jacket",
+    "/Room/Extras/pedestrian_06/Trousers",
+    "/Room/Extras/pedestrian_06/HeadAndHands",
+    "/Room/Extras/pedestrian_06/HairAndShoes",
+    "/Room/Extras/small_box_01/Left",
+    "/Room/Extras/small_box_01/Tape",
+    "/Room/Extras/small_box_01/Right",
+    "/Room/Extras/small_box_02/Left",
+    "/Room/Extras/small_box_02/Tape",
+    "/Room/Extras/small_box_02/Right",
+    "/Room/Extras/small_box_03/Left",
+    "/Room/Extras/small_box_03/Tape",
+    "/Room/Extras/small_box_03/Right",
+    "/Room/Extras/small_box_04/Left",
+    "/Room/Extras/small_box_04/Tape",
+    "/Room/Extras/small_box_04/Right",
+    "/Room/Extras/small_box_05/Left",
+    "/Room/Extras/small_box_05/Tape",
+    "/Room/Extras/small_box_05/Right",
+    "/Room/Extras/small_box_06/Left",
+    "/Room/Extras/small_box_06/Tape",
+    "/Room/Extras/small_box_06/Right",
+    "/Room/Extras/small_box_07/Left",
+    "/Room/Extras/small_box_07/Tape",
+    "/Room/Extras/small_box_07/Right",
+    "/Room/Extras/small_box_08/Left",
+    "/Room/Extras/small_box_08/Tape",
+    "/Room/Extras/small_box_08/Right",
+    "/Room/Extras/large_box_01/Left",
+    "/Room/Extras/large_box_01/Tape",
+    "/Room/Extras/large_box_01/Right",
+    "/Room/Extras/large_box_02/Left",
+    "/Room/Extras/large_box_02/Tape",
+    "/Room/Extras/large_box_02/Right",
+    "/Room/Extras/large_box_03/Left",
+    "/Room/Extras/large_box_03/Tape",
+    "/Room/Extras/large_box_03/Right",
+    "/Room/Extras/large_box_04/Left",
+    "/Room/Extras/large_box_04/Tape",
+    "/Room/Extras/large_box_04/Right",
+    "/Room/Extras/large_box_05/Left",
+    "/Room/Extras/large_box_05/Tape",
+    "/Room/Extras/large_box_05/Right",
+    "/Room/Extras/large_box_06/Left",
+    "/Room/Extras/large_box_06/Tape",
+    "/Room/Extras/large_box_06/Right"
+  ],
+  "avoidance_obstacle_groups": [
+    {
+      "id": "stair_platform_ramp",
+      "prims": [
+        "/Room/stair_platform_ramp/Step_20cm",
+        "/Room/stair_platform_ramp/TopPlatform_40cm",
+        "/Room/stair_platform_ramp/Ramp_120cm_slope"
+      ]
+    },
+    {
+      "id": "main_staircase",
+      "prims": [
+        "/Room/staircase/Staircase/L1",
+        "/Room/staircase/Staircase/L2",
+        "/Room/staircase/Staircase/L3",
+        "/Room/staircase/Staircase/R3",
+        "/Room/staircase/Staircase/R2",
+        "/Room/staircase/Staircase/R1",
+        "/Room/staircase/Staircase/platformtop"
+      ]
+    },
+    {
+      "id": "table_01",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Furniture/table_01/Top",
+        "/Room/Furniture/table_01/Leg_1",
+        "/Room/Furniture/table_01/Leg_2",
+        "/Room/Furniture/table_01/Leg_3",
+        "/Room/Furniture/table_01/Leg_4"
+      ]
+    },
+    {
+      "id": "table_02",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Furniture/table_02/Top",
+        "/Room/Furniture/table_02/Leg_1",
+        "/Room/Furniture/table_02/Leg_2",
+        "/Room/Furniture/table_02/Leg_3",
+        "/Room/Furniture/table_02/Leg_4"
+      ]
+    },
+    {
+      "id": "table_03",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Furniture/table_03/Top",
+        "/Room/Furniture/table_03/Leg_1",
+        "/Room/Furniture/table_03/Leg_2",
+        "/Room/Furniture/table_03/Leg_3",
+        "/Room/Furniture/table_03/Leg_4"
+      ]
+    },
+    {
+      "id": "table_04",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Furniture/table_04/Top",
+        "/Room/Furniture/table_04/Leg_1",
+        "/Room/Furniture/table_04/Leg_2",
+        "/Room/Furniture/table_04/Leg_3",
+        "/Room/Furniture/table_04/Leg_4"
+      ]
+    },
+    {
+      "id": "table_05",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Furniture/table_05/Top",
+        "/Room/Furniture/table_05/Leg_1",
+        "/Room/Furniture/table_05/Leg_2",
+        "/Room/Furniture/table_05/Leg_3",
+        "/Room/Furniture/table_05/Leg_4"
+      ]
+    },
+    {
+      "id": "table_06",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Furniture/table_06/Top",
+        "/Room/Furniture/table_06/Leg_1",
+        "/Room/Furniture/table_06/Leg_2",
+        "/Room/Furniture/table_06/Leg_3",
+        "/Room/Furniture/table_06/Leg_4"
+      ]
+    },
+    {
+      "id": "table_07",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Furniture/table_07/Top",
+        "/Room/Furniture/table_07/Leg_1",
+        "/Room/Furniture/table_07/Leg_2",
+        "/Room/Furniture/table_07/Leg_3",
+        "/Room/Furniture/table_07/Leg_4"
+      ]
+    },
+    {
+      "id": "table_08",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Furniture/table_08/Top",
+        "/Room/Furniture/table_08/Leg_1",
+        "/Room/Furniture/table_08/Leg_2",
+        "/Room/Furniture/table_08/Leg_3",
+        "/Room/Furniture/table_08/Leg_4"
+      ]
+    },
+    {
+      "id": "chair_01",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Furniture/chair_01/Seat",
+        "/Room/Furniture/chair_01/Back",
+        "/Room/Furniture/chair_01/Leg_1",
+        "/Room/Furniture/chair_01/Leg_2",
+        "/Room/Furniture/chair_01/Leg_3",
+        "/Room/Furniture/chair_01/Leg_4"
+      ]
+    },
+    {
+      "id": "chair_02",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Furniture/chair_02/Seat",
+        "/Room/Furniture/chair_02/Back",
+        "/Room/Furniture/chair_02/Leg_1",
+        "/Room/Furniture/chair_02/Leg_2",
+        "/Room/Furniture/chair_02/Leg_3",
+        "/Room/Furniture/chair_02/Leg_4"
+      ]
+    },
+    {
+      "id": "chair_03",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Furniture/chair_03/Seat",
+        "/Room/Furniture/chair_03/Back",
+        "/Room/Furniture/chair_03/Leg_1",
+        "/Room/Furniture/chair_03/Leg_2",
+        "/Room/Furniture/chair_03/Leg_3",
+        "/Room/Furniture/chair_03/Leg_4"
+      ]
+    },
+    {
+      "id": "chair_04",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Furniture/chair_04/Seat",
+        "/Room/Furniture/chair_04/Back",
+        "/Room/Furniture/chair_04/Leg_1",
+        "/Room/Furniture/chair_04/Leg_2",
+        "/Room/Furniture/chair_04/Leg_3",
+        "/Room/Furniture/chair_04/Leg_4"
+      ]
+    },
+    {
+      "id": "chair_05",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Furniture/chair_05/Seat",
+        "/Room/Furniture/chair_05/Back",
+        "/Room/Furniture/chair_05/Leg_1",
+        "/Room/Furniture/chair_05/Leg_2",
+        "/Room/Furniture/chair_05/Leg_3",
+        "/Room/Furniture/chair_05/Leg_4"
+      ]
+    },
+    {
+      "id": "chair_06",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Furniture/chair_06/Seat",
+        "/Room/Furniture/chair_06/Back",
+        "/Room/Furniture/chair_06/Leg_1",
+        "/Room/Furniture/chair_06/Leg_2",
+        "/Room/Furniture/chair_06/Leg_3",
+        "/Room/Furniture/chair_06/Leg_4"
+      ]
+    },
+    {
+      "id": "chair_07",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Furniture/chair_07/Seat",
+        "/Room/Furniture/chair_07/Back",
+        "/Room/Furniture/chair_07/Leg_1",
+        "/Room/Furniture/chair_07/Leg_2",
+        "/Room/Furniture/chair_07/Leg_3",
+        "/Room/Furniture/chair_07/Leg_4"
+      ]
+    },
+    {
+      "id": "chair_08",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Furniture/chair_08/Seat",
+        "/Room/Furniture/chair_08/Back",
+        "/Room/Furniture/chair_08/Leg_1",
+        "/Room/Furniture/chair_08/Leg_2",
+        "/Room/Furniture/chair_08/Leg_3",
+        "/Room/Furniture/chair_08/Leg_4"
+      ]
+    },
+    {
+      "id": "chair_09",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Furniture/chair_09/Seat",
+        "/Room/Furniture/chair_09/Back",
+        "/Room/Furniture/chair_09/Leg_1",
+        "/Room/Furniture/chair_09/Leg_2",
+        "/Room/Furniture/chair_09/Leg_3",
+        "/Room/Furniture/chair_09/Leg_4"
+      ]
+    },
+    {
+      "id": "chair_10",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Furniture/chair_10/Seat",
+        "/Room/Furniture/chair_10/Back",
+        "/Room/Furniture/chair_10/Leg_1",
+        "/Room/Furniture/chair_10/Leg_2",
+        "/Room/Furniture/chair_10/Leg_3",
+        "/Room/Furniture/chair_10/Leg_4"
+      ]
+    },
+    {
+      "id": "chair_11",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Furniture/chair_11/Seat",
+        "/Room/Furniture/chair_11/Back",
+        "/Room/Furniture/chair_11/Leg_1",
+        "/Room/Furniture/chair_11/Leg_2",
+        "/Room/Furniture/chair_11/Leg_3",
+        "/Room/Furniture/chair_11/Leg_4"
+      ]
+    },
+    {
+      "id": "chair_12",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Furniture/chair_12/Seat",
+        "/Room/Furniture/chair_12/Back",
+        "/Room/Furniture/chair_12/Leg_1",
+        "/Room/Furniture/chair_12/Leg_2",
+        "/Room/Furniture/chair_12/Leg_3",
+        "/Room/Furniture/chair_12/Leg_4"
+      ]
+    },
+    {
+      "id": "chair_13",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Furniture/chair_13/Seat",
+        "/Room/Furniture/chair_13/Back",
+        "/Room/Furniture/chair_13/Leg_1",
+        "/Room/Furniture/chair_13/Leg_2",
+        "/Room/Furniture/chair_13/Leg_3",
+        "/Room/Furniture/chair_13/Leg_4"
+      ]
+    },
+    {
+      "id": "chair_14",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Furniture/chair_14/Seat",
+        "/Room/Furniture/chair_14/Back",
+        "/Room/Furniture/chair_14/Leg_1",
+        "/Room/Furniture/chair_14/Leg_2",
+        "/Room/Furniture/chair_14/Leg_3",
+        "/Room/Furniture/chair_14/Leg_4"
+      ]
+    },
+    {
+      "id": "chair_15",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Furniture/chair_15/Seat",
+        "/Room/Furniture/chair_15/Back",
+        "/Room/Furniture/chair_15/Leg_1",
+        "/Room/Furniture/chair_15/Leg_2",
+        "/Room/Furniture/chair_15/Leg_3",
+        "/Room/Furniture/chair_15/Leg_4"
+      ]
+    },
+    {
+      "id": "chair_16",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Furniture/chair_16/Seat",
+        "/Room/Furniture/chair_16/Back",
+        "/Room/Furniture/chair_16/Leg_1",
+        "/Room/Furniture/chair_16/Leg_2",
+        "/Room/Furniture/chair_16/Leg_3",
+        "/Room/Furniture/chair_16/Leg_4"
+      ]
+    },
+    {
+      "id": "staircase_extra_01",
+      "kind": "stair_obstacle",
+      "prims": [
+        "/Room/staircase_extra_01/Staircase/L1",
+        "/Room/staircase_extra_01/Staircase/L2",
+        "/Room/staircase_extra_01/Staircase/L3",
+        "/Room/staircase_extra_01/Staircase/R3",
+        "/Room/staircase_extra_01/Staircase/R2",
+        "/Room/staircase_extra_01/Staircase/R1",
+        "/Room/staircase_extra_01/Staircase/platformtop"
+      ],
+      "module_kind": "main_staircase"
+    },
+    {
+      "id": "staircase_extra_02",
+      "kind": "stair_obstacle",
+      "prims": [
+        "/Room/staircase_extra_02/Staircase/L1",
+        "/Room/staircase_extra_02/Staircase/L2",
+        "/Room/staircase_extra_02/Staircase/L3",
+        "/Room/staircase_extra_02/Staircase/R3",
+        "/Room/staircase_extra_02/Staircase/R2",
+        "/Room/staircase_extra_02/Staircase/R1",
+        "/Room/staircase_extra_02/Staircase/platformtop"
+      ],
+      "module_kind": "main_staircase"
+    },
+    {
+      "id": "stair_platform_ramp_extra_01",
+      "kind": "stair_obstacle",
+      "prims": [
+        "/Room/stair_platform_ramp_extra_01/Step_20cm",
+        "/Room/stair_platform_ramp_extra_01/TopPlatform_40cm",
+        "/Room/stair_platform_ramp_extra_01/Ramp_120cm_slope"
+      ],
+      "module_kind": "stair_platform_ramp"
+    },
+    {
+      "id": "stair_platform_ramp_extra_02",
+      "kind": "stair_obstacle",
+      "prims": [
+        "/Room/stair_platform_ramp_extra_02/Step_20cm",
+        "/Room/stair_platform_ramp_extra_02/TopPlatform_40cm",
+        "/Room/stair_platform_ramp_extra_02/Ramp_120cm_slope"
+      ],
+      "module_kind": "stair_platform_ramp"
+    },
+    {
+      "id": "pedestrian_01",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Extras/pedestrian_01/Jacket",
+        "/Room/Extras/pedestrian_01/Trousers",
+        "/Room/Extras/pedestrian_01/HeadAndHands",
+        "/Room/Extras/pedestrian_01/HairAndShoes"
+      ]
+    },
+    {
+      "id": "pedestrian_02",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Extras/pedestrian_02/Jacket",
+        "/Room/Extras/pedestrian_02/Trousers",
+        "/Room/Extras/pedestrian_02/HeadAndHands",
+        "/Room/Extras/pedestrian_02/HairAndShoes"
+      ]
+    },
+    {
+      "id": "pedestrian_03",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Extras/pedestrian_03/Jacket",
+        "/Room/Extras/pedestrian_03/Trousers",
+        "/Room/Extras/pedestrian_03/HeadAndHands",
+        "/Room/Extras/pedestrian_03/HairAndShoes"
+      ]
+    },
+    {
+      "id": "pedestrian_04",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Extras/pedestrian_04/Jacket",
+        "/Room/Extras/pedestrian_04/Trousers",
+        "/Room/Extras/pedestrian_04/HeadAndHands",
+        "/Room/Extras/pedestrian_04/HairAndShoes"
+      ]
+    },
+    {
+      "id": "pedestrian_05",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Extras/pedestrian_05/Jacket",
+        "/Room/Extras/pedestrian_05/Trousers",
+        "/Room/Extras/pedestrian_05/HeadAndHands",
+        "/Room/Extras/pedestrian_05/HairAndShoes"
+      ]
+    },
+    {
+      "id": "pedestrian_06",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Extras/pedestrian_06/Jacket",
+        "/Room/Extras/pedestrian_06/Trousers",
+        "/Room/Extras/pedestrian_06/HeadAndHands",
+        "/Room/Extras/pedestrian_06/HairAndShoes"
+      ]
+    },
+    {
+      "id": "small_box_01",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Extras/small_box_01/Left",
+        "/Room/Extras/small_box_01/Tape",
+        "/Room/Extras/small_box_01/Right"
+      ]
+    },
+    {
+      "id": "small_box_02",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Extras/small_box_02/Left",
+        "/Room/Extras/small_box_02/Tape",
+        "/Room/Extras/small_box_02/Right"
+      ]
+    },
+    {
+      "id": "small_box_03",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Extras/small_box_03/Left",
+        "/Room/Extras/small_box_03/Tape",
+        "/Room/Extras/small_box_03/Right"
+      ]
+    },
+    {
+      "id": "small_box_04",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Extras/small_box_04/Left",
+        "/Room/Extras/small_box_04/Tape",
+        "/Room/Extras/small_box_04/Right"
+      ]
+    },
+    {
+      "id": "small_box_05",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Extras/small_box_05/Left",
+        "/Room/Extras/small_box_05/Tape",
+        "/Room/Extras/small_box_05/Right"
+      ]
+    },
+    {
+      "id": "small_box_06",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Extras/small_box_06/Left",
+        "/Room/Extras/small_box_06/Tape",
+        "/Room/Extras/small_box_06/Right"
+      ]
+    },
+    {
+      "id": "small_box_07",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Extras/small_box_07/Left",
+        "/Room/Extras/small_box_07/Tape",
+        "/Room/Extras/small_box_07/Right"
+      ]
+    },
+    {
+      "id": "small_box_08",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Extras/small_box_08/Left",
+        "/Room/Extras/small_box_08/Tape",
+        "/Room/Extras/small_box_08/Right"
+      ]
+    },
+    {
+      "id": "large_box_01",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Extras/large_box_01/Left",
+        "/Room/Extras/large_box_01/Tape",
+        "/Room/Extras/large_box_01/Right"
+      ]
+    },
+    {
+      "id": "large_box_02",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Extras/large_box_02/Left",
+        "/Room/Extras/large_box_02/Tape",
+        "/Room/Extras/large_box_02/Right"
+      ]
+    },
+    {
+      "id": "large_box_03",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Extras/large_box_03/Left",
+        "/Room/Extras/large_box_03/Tape",
+        "/Room/Extras/large_box_03/Right"
+      ]
+    },
+    {
+      "id": "large_box_04",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Extras/large_box_04/Left",
+        "/Room/Extras/large_box_04/Tape",
+        "/Room/Extras/large_box_04/Right"
+      ]
+    },
+    {
+      "id": "large_box_05",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Extras/large_box_05/Left",
+        "/Room/Extras/large_box_05/Tape",
+        "/Room/Extras/large_box_05/Right"
+      ]
+    },
+    {
+      "id": "large_box_06",
+      "kind": "furniture",
+      "prims": [
+        "/Room/Extras/large_box_06/Left",
+        "/Room/Extras/large_box_06/Tape",
+        "/Room/Extras/large_box_06/Right"
+      ]
+    }
+  ],
+  "removed_object_roots": [
+    "/Room/four_wheel",
+    "/Room/four_wheel_01",
+    "/Room/four_wheel_02",
+    "/Room/gate",
+    "/Room/gate_01"
+  ],
+  "scale_applied": 1.0,
+  "notes": [
+    "28x18m spread floor; obstacle sizes stay fixed and layout offsets are doubled from compact.",
+    "Tables/chairs are static physical obstacles; their complete XY footprint must be bypassed.",
+    "Two extra main staircases and two extra stair/platform/ramp modules use the original assets and dimensions.",
+    "Fixed left-to-right play route is provided by scripts/play_simple7_spread4.py.",
+    "Static figures and cartons use the same triangles for depth and collision."
+  ],
+  "scene_id": "lab_room_compact_spread4e_mixed",
+  "room_size_m": [
+    28.0,
+    18.0
+  ],
+  "furniture": [
+    {
+      "id": "table_01",
+      "kind": "table",
+      "xy": [
+        -4.6,
+        -2.2
+      ],
+      "yaw": 0.0,
+      "size": [
+        1.6,
+        0.8
+      ],
+      "height": 0.78,
+      "prims": [
+        "/Room/Furniture/table_01/Top",
+        "/Room/Furniture/table_01/Leg_1",
+        "/Room/Furniture/table_01/Leg_2",
+        "/Room/Furniture/table_01/Leg_3",
+        "/Room/Furniture/table_01/Leg_4"
+      ],
+      "min_m": [
+        -5.400000011920929,
+        -2.6000000059604647,
+        -9.536743172944284e-09
+      ],
+      "max_m": [
+        -3.7999999880790707,
+        -1.7999999940395357,
+        0.780000000372529
+      ]
+    },
+    {
+      "id": "table_02",
+      "kind": "table",
+      "xy": [
+        9.0,
+        3.7
+      ],
+      "yaw": 90.0,
+      "size": [
+        1.4,
+        0.8
+      ],
+      "height": 0.75,
+      "prims": [
+        "/Room/Furniture/table_02/Top",
+        "/Room/Furniture/table_02/Leg_1",
+        "/Room/Furniture/table_02/Leg_2",
+        "/Room/Furniture/table_02/Leg_3",
+        "/Room/Furniture/table_02/Leg_4"
+      ],
+      "min_m": [
+        8.599999994039536,
+        3.000000011920929,
+        5.960464455334602e-09
+      ],
+      "max_m": [
+        9.400000005960464,
+        4.399999988079071,
+        0.750000000372529
+      ]
+    },
+    {
+      "id": "table_03",
+      "kind": "table",
+      "xy": [
+        -8.0,
+        5.5
+      ],
+      "yaw": 0.0,
+      "size": [
+        1.4,
+        0.8
+      ],
+      "height": 0.75,
+      "prims": [
+        "/Room/Furniture/table_03/Top",
+        "/Room/Furniture/table_03/Leg_1",
+        "/Room/Furniture/table_03/Leg_2",
+        "/Room/Furniture/table_03/Leg_3",
+        "/Room/Furniture/table_03/Leg_4"
+      ],
+      "min_m": [
+        -8.699999988079071,
+        5.0999999940395355,
+        5.960464455334602e-09
+      ],
+      "max_m": [
+        -7.300000011920929,
+        5.9000000059604645,
+        0.750000000372529
+      ]
+    },
+    {
+      "id": "table_04",
+      "kind": "table",
+      "xy": [
+        5.0,
+        -5.5
+      ],
+      "yaw": 90.0,
+      "size": [
+        1.6,
+        0.8
+      ],
+      "height": 0.78,
+      "prims": [
+        "/Room/Furniture/table_04/Top",
+        "/Room/Furniture/table_04/Leg_1",
+        "/Room/Furniture/table_04/Leg_2",
+        "/Room/Furniture/table_04/Leg_3",
+        "/Room/Furniture/table_04/Leg_4"
+      ],
+      "min_m": [
+        4.5999999940395355,
+        -6.300000011920929,
+        -9.536743172944284e-09
+      ],
+      "max_m": [
+        5.4000000059604645,
+        -4.699999988079071,
+        0.780000000372529
+      ]
+    },
+    {
+      "id": "table_05",
+      "kind": "table",
+      "xy": [
+        -11.0,
+        -0.5
+      ],
+      "yaw": 0.0,
+      "size": [
+        1.4,
+        0.8
+      ],
+      "height": 0.75,
+      "prims": [
+        "/Room/Furniture/table_05/Top",
+        "/Room/Furniture/table_05/Leg_1",
+        "/Room/Furniture/table_05/Leg_2",
+        "/Room/Furniture/table_05/Leg_3",
+        "/Room/Furniture/table_05/Leg_4"
+      ],
+      "min_m": [
+        -11.699999988079071,
+        -0.9000000059604645,
+        5.960464455334602e-09
+      ],
+      "max_m": [
+        -10.300000011920929,
+        -0.09999999403953552,
+        0.750000000372529
+      ]
+    },
+    {
+      "id": "table_06",
+      "kind": "table",
+      "xy": [
+        1.0,
+        0.5
+      ],
+      "yaw": 90.0,
+      "size": [
+        1.4,
+        0.8
+      ],
+      "height": 0.75,
+      "prims": [
+        "/Room/Furniture/table_06/Top",
+        "/Room/Furniture/table_06/Leg_1",
+        "/Room/Furniture/table_06/Leg_2",
+        "/Room/Furniture/table_06/Leg_3",
+        "/Room/Furniture/table_06/Leg_4"
+      ],
+      "min_m": [
+        0.5999999940395353,
+        -0.19999998807907116,
+        5.960464455334602e-09
+      ],
+      "max_m": [
+        1.4000000059604647,
+        1.199999988079071,
+        0.750000000372529
+      ]
+    },
+    {
+      "id": "table_07",
+      "kind": "table",
+      "xy": [
+        11.0,
+        -6.5
+      ],
+      "yaw": 0.0,
+      "size": [
+        1.6,
+        0.8
+      ],
+      "height": 0.78,
+      "prims": [
+        "/Room/Furniture/table_07/Top",
+        "/Room/Furniture/table_07/Leg_1",
+        "/Room/Furniture/table_07/Leg_2",
+        "/Room/Furniture/table_07/Leg_3",
+        "/Room/Furniture/table_07/Leg_4"
+      ],
+      "min_m": [
+        10.199999988079071,
+        -6.9000000059604645,
+        -9.536743172944284e-09
+      ],
+      "max_m": [
+        11.800000011920929,
+        -6.0999999940395355,
+        0.780000000372529
+      ]
+    },
+    {
+      "id": "table_08",
+      "kind": "table",
+      "xy": [
+        -2.0,
+        6.8
+      ],
+      "yaw": 90.0,
+      "size": [
+        1.4,
+        0.8
+      ],
+      "height": 0.75,
+      "prims": [
+        "/Room/Furniture/table_08/Top",
+        "/Room/Furniture/table_08/Leg_1",
+        "/Room/Furniture/table_08/Leg_2",
+        "/Room/Furniture/table_08/Leg_3",
+        "/Room/Furniture/table_08/Leg_4"
+      ],
+      "min_m": [
+        -2.4000000059604645,
+        6.100000011920929,
+        5.960464455334602e-09
+      ],
+      "max_m": [
+        -1.5999999940395353,
+        7.499999988079071,
+        0.750000000372529
+      ]
+    },
+    {
+      "id": "chair_01",
+      "kind": "chair",
+      "xy": [
+        -9.4,
+        -5.2
+      ],
+      "yaw": 90.0,
+      "prims": [
+        "/Room/Furniture/chair_01/Seat",
+        "/Room/Furniture/chair_01/Back",
+        "/Room/Furniture/chair_01/Leg_1",
+        "/Room/Furniture/chair_01/Leg_2",
+        "/Room/Furniture/chair_01/Leg_3",
+        "/Room/Furniture/chair_01/Leg_4"
+      ],
+      "min_m": [
+        -9.65,
+        -5.45,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -9.15,
+        -4.95,
+        0.9000000035762787
+      ]
+    },
+    {
+      "id": "chair_02",
+      "kind": "chair",
+      "xy": [
+        -1.0,
+        -5.6
+      ],
+      "yaw": 0.0,
+      "prims": [
+        "/Room/Furniture/chair_02/Seat",
+        "/Room/Furniture/chair_02/Back",
+        "/Room/Furniture/chair_02/Leg_1",
+        "/Room/Furniture/chair_02/Leg_2",
+        "/Room/Furniture/chair_02/Leg_3",
+        "/Room/Furniture/chair_02/Leg_4"
+      ],
+      "min_m": [
+        -1.25,
+        -5.85,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -0.75,
+        -5.35,
+        0.9000000035762787
+      ]
+    },
+    {
+      "id": "chair_03",
+      "kind": "chair",
+      "xy": [
+        2.3,
+        6.4
+      ],
+      "yaw": -90.0,
+      "prims": [
+        "/Room/Furniture/chair_03/Seat",
+        "/Room/Furniture/chair_03/Back",
+        "/Room/Furniture/chair_03/Leg_1",
+        "/Room/Furniture/chair_03/Leg_2",
+        "/Room/Furniture/chair_03/Leg_3",
+        "/Room/Furniture/chair_03/Leg_4"
+      ],
+      "min_m": [
+        2.05,
+        6.15,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        2.55,
+        6.65,
+        0.9000000035762787
+      ]
+    },
+    {
+      "id": "chair_04",
+      "kind": "chair",
+      "xy": [
+        5.6,
+        4.8
+      ],
+      "yaw": 90.0,
+      "prims": [
+        "/Room/Furniture/chair_04/Seat",
+        "/Room/Furniture/chair_04/Back",
+        "/Room/Furniture/chair_04/Leg_1",
+        "/Room/Furniture/chair_04/Leg_2",
+        "/Room/Furniture/chair_04/Leg_3",
+        "/Room/Furniture/chair_04/Leg_4"
+      ],
+      "min_m": [
+        5.35,
+        4.55,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        5.85,
+        5.05,
+        0.9000000035762787
+      ]
+    },
+    {
+      "id": "chair_05",
+      "kind": "chair",
+      "xy": [
+        -10.0,
+        1.5
+      ],
+      "yaw": 90.0,
+      "prims": [
+        "/Room/Furniture/chair_05/Seat",
+        "/Room/Furniture/chair_05/Back",
+        "/Room/Furniture/chair_05/Leg_1",
+        "/Room/Furniture/chair_05/Leg_2",
+        "/Room/Furniture/chair_05/Leg_3",
+        "/Room/Furniture/chair_05/Leg_4"
+      ],
+      "min_m": [
+        -10.25,
+        1.25,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -9.75,
+        1.75,
+        0.9000000035762787
+      ]
+    },
+    {
+      "id": "chair_06",
+      "kind": "chair",
+      "xy": [
+        10.5,
+        -2.5
+      ],
+      "yaw": 0.0,
+      "prims": [
+        "/Room/Furniture/chair_06/Seat",
+        "/Room/Furniture/chair_06/Back",
+        "/Room/Furniture/chair_06/Leg_1",
+        "/Room/Furniture/chair_06/Leg_2",
+        "/Room/Furniture/chair_06/Leg_3",
+        "/Room/Furniture/chair_06/Leg_4"
+      ],
+      "min_m": [
+        10.25,
+        -2.75,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        10.75,
+        -2.25,
+        0.9000000035762787
+      ]
+    },
+    {
+      "id": "chair_07",
+      "kind": "chair",
+      "xy": [
+        2.0,
+        -3.5
+      ],
+      "yaw": 90.0,
+      "prims": [
+        "/Room/Furniture/chair_07/Seat",
+        "/Room/Furniture/chair_07/Back",
+        "/Room/Furniture/chair_07/Leg_1",
+        "/Room/Furniture/chair_07/Leg_2",
+        "/Room/Furniture/chair_07/Leg_3",
+        "/Room/Furniture/chair_07/Leg_4"
+      ],
+      "min_m": [
+        1.75,
+        -3.75,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        2.25,
+        -3.25,
+        0.9000000035762787
+      ]
+    },
+    {
+      "id": "chair_08",
+      "kind": "chair",
+      "xy": [
+        -6.0,
+        7.2
+      ],
+      "yaw": 0.0,
+      "prims": [
+        "/Room/Furniture/chair_08/Seat",
+        "/Room/Furniture/chair_08/Back",
+        "/Room/Furniture/chair_08/Leg_1",
+        "/Room/Furniture/chair_08/Leg_2",
+        "/Room/Furniture/chair_08/Leg_3",
+        "/Room/Furniture/chair_08/Leg_4"
+      ],
+      "min_m": [
+        -6.25,
+        6.95,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -5.75,
+        7.45,
+        0.9000000035762787
+      ]
+    },
+    {
+      "id": "chair_09",
+      "kind": "chair",
+      "xy": [
+        -12.0,
+        -3.5
+      ],
+      "yaw": 0.0,
+      "prims": [
+        "/Room/Furniture/chair_09/Seat",
+        "/Room/Furniture/chair_09/Back",
+        "/Room/Furniture/chair_09/Leg_1",
+        "/Room/Furniture/chair_09/Leg_2",
+        "/Room/Furniture/chair_09/Leg_3",
+        "/Room/Furniture/chair_09/Leg_4"
+      ],
+      "min_m": [
+        -12.25,
+        -3.75,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -11.75,
+        -3.25,
+        0.9000000035762787
+      ]
+    },
+    {
+      "id": "chair_10",
+      "kind": "chair",
+      "xy": [
+        -7.0,
+        -7.0
+      ],
+      "yaw": 90.0,
+      "prims": [
+        "/Room/Furniture/chair_10/Seat",
+        "/Room/Furniture/chair_10/Back",
+        "/Room/Furniture/chair_10/Leg_1",
+        "/Room/Furniture/chair_10/Leg_2",
+        "/Room/Furniture/chair_10/Leg_3",
+        "/Room/Furniture/chair_10/Leg_4"
+      ],
+      "min_m": [
+        -7.25,
+        -7.25,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -6.75,
+        -6.75,
+        0.9000000035762787
+      ]
+    },
+    {
+      "id": "chair_11",
+      "kind": "chair",
+      "xy": [
+        -3.0,
+        -6.5
+      ],
+      "yaw": 0.0,
+      "prims": [
+        "/Room/Furniture/chair_11/Seat",
+        "/Room/Furniture/chair_11/Back",
+        "/Room/Furniture/chair_11/Leg_1",
+        "/Room/Furniture/chair_11/Leg_2",
+        "/Room/Furniture/chair_11/Leg_3",
+        "/Room/Furniture/chair_11/Leg_4"
+      ],
+      "min_m": [
+        -3.25,
+        -6.75,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -2.75,
+        -6.25,
+        0.9000000035762787
+      ]
+    },
+    {
+      "id": "chair_12",
+      "kind": "chair",
+      "xy": [
+        0.0,
+        -1.5
+      ],
+      "yaw": 90.0,
+      "prims": [
+        "/Room/Furniture/chair_12/Seat",
+        "/Room/Furniture/chair_12/Back",
+        "/Room/Furniture/chair_12/Leg_1",
+        "/Room/Furniture/chair_12/Leg_2",
+        "/Room/Furniture/chair_12/Leg_3",
+        "/Room/Furniture/chair_12/Leg_4"
+      ],
+      "min_m": [
+        -0.25000000000000006,
+        -1.75,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        0.25000000000000006,
+        -1.25,
+        0.9000000035762787
+      ]
+    },
+    {
+      "id": "chair_13",
+      "kind": "chair",
+      "xy": [
+        4.0,
+        -7.0
+      ],
+      "yaw": 0.0,
+      "prims": [
+        "/Room/Furniture/chair_13/Seat",
+        "/Room/Furniture/chair_13/Back",
+        "/Room/Furniture/chair_13/Leg_1",
+        "/Room/Furniture/chair_13/Leg_2",
+        "/Room/Furniture/chair_13/Leg_3",
+        "/Room/Furniture/chair_13/Leg_4"
+      ],
+      "min_m": [
+        3.75,
+        -7.25,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        4.25,
+        -6.75,
+        0.9000000035762787
+      ]
+    },
+    {
+      "id": "chair_14",
+      "kind": "chair",
+      "xy": [
+        8.0,
+        -1.0
+      ],
+      "yaw": 90.0,
+      "prims": [
+        "/Room/Furniture/chair_14/Seat",
+        "/Room/Furniture/chair_14/Back",
+        "/Room/Furniture/chair_14/Leg_1",
+        "/Room/Furniture/chair_14/Leg_2",
+        "/Room/Furniture/chair_14/Leg_3",
+        "/Room/Furniture/chair_14/Leg_4"
+      ],
+      "min_m": [
+        7.75,
+        -1.25,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        8.25,
+        -0.75,
+        0.9000000035762787
+      ]
+    },
+    {
+      "id": "chair_15",
+      "kind": "chair",
+      "xy": [
+        10.5,
+        6.5
+      ],
+      "yaw": 0.0,
+      "prims": [
+        "/Room/Furniture/chair_15/Seat",
+        "/Room/Furniture/chair_15/Back",
+        "/Room/Furniture/chair_15/Leg_1",
+        "/Room/Furniture/chair_15/Leg_2",
+        "/Room/Furniture/chair_15/Leg_3",
+        "/Room/Furniture/chair_15/Leg_4"
+      ],
+      "min_m": [
+        10.25,
+        6.25,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        10.75,
+        6.75,
+        0.9000000035762787
+      ]
+    },
+    {
+      "id": "chair_16",
+      "kind": "chair",
+      "xy": [
+        -10.5,
+        7.0
+      ],
+      "yaw": 90.0,
+      "prims": [
+        "/Room/Furniture/chair_16/Seat",
+        "/Room/Furniture/chair_16/Back",
+        "/Room/Furniture/chair_16/Leg_1",
+        "/Room/Furniture/chair_16/Leg_2",
+        "/Room/Furniture/chair_16/Leg_3",
+        "/Room/Furniture/chair_16/Leg_4"
+      ],
+      "min_m": [
+        -10.75,
+        6.75,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -10.25,
+        7.25,
+        0.9000000035762787
+      ]
+    }
+  ],
+  "stair_modules": [
+    {
+      "id": "staircase_extra_01",
+      "kind": "main_staircase",
+      "asset": "staircase.usd",
+      "xy": [
+        -0.8,
+        3.7
+      ],
+      "yaw": 0.0,
+      "prims": [
+        "/Room/staircase_extra_01/Staircase/L1",
+        "/Room/staircase_extra_01/Staircase/L2",
+        "/Room/staircase_extra_01/Staircase/L3",
+        "/Room/staircase_extra_01/Staircase/R3",
+        "/Room/staircase_extra_01/Staircase/R2",
+        "/Room/staircase_extra_01/Staircase/R1",
+        "/Room/staircase_extra_01/Staircase/platformtop"
+      ],
+      "min_m": [
+        -1.5,
+        2.5000000000000004,
+        -2.7755575615628914e-17
+      ],
+      "max_m": [
+        -0.10000000000000009,
+        5.200000000000001,
+        0.6
+      ]
+    },
+    {
+      "id": "staircase_extra_02",
+      "kind": "main_staircase",
+      "asset": "staircase.usd",
+      "xy": [
+        4.5,
+        1.8
+      ],
+      "yaw": 0.0,
+      "prims": [
+        "/Room/staircase_extra_02/Staircase/L1",
+        "/Room/staircase_extra_02/Staircase/L2",
+        "/Room/staircase_extra_02/Staircase/L3",
+        "/Room/staircase_extra_02/Staircase/R3",
+        "/Room/staircase_extra_02/Staircase/R2",
+        "/Room/staircase_extra_02/Staircase/R1",
+        "/Room/staircase_extra_02/Staircase/platformtop"
+      ],
+      "min_m": [
+        3.8,
+        0.6,
+        -2.7755575615628914e-17
+      ],
+      "max_m": [
+        5.2,
+        3.3000000000000003,
+        0.6
+      ]
+    },
+    {
+      "id": "stair_platform_ramp_extra_01",
+      "kind": "stair_platform_ramp",
+      "asset": "stair_platform_ramp.usd",
+      "xy": [
+        -7.5,
+        -3.8
+      ],
+      "yaw": 0.0,
+      "prims": [
+        "/Room/stair_platform_ramp_extra_01/Step_20cm",
+        "/Room/stair_platform_ramp_extra_01/TopPlatform_40cm",
+        "/Room/stair_platform_ramp_extra_01/Ramp_120cm_slope"
+      ],
+      "min_m": [
+        -8.665685425,
+        -4.5,
+        0.0
+      ],
+      "max_m": [
+        -6.334314584732056,
+        -3.0999999999999996,
+        0.4000000059604645
+      ]
+    },
+    {
+      "id": "stair_platform_ramp_extra_02",
+      "kind": "stair_platform_ramp",
+      "asset": "stair_platform_ramp.usd",
+      "xy": [
+        7.5,
+        6.3
+      ],
+      "yaw": 0.0,
+      "prims": [
+        "/Room/stair_platform_ramp_extra_02/Step_20cm",
+        "/Room/stair_platform_ramp_extra_02/TopPlatform_40cm",
+        "/Room/stair_platform_ramp_extra_02/Ramp_120cm_slope"
+      ],
+      "min_m": [
+        6.334314575,
+        5.6,
+        0.0
+      ],
+      "max_m": [
+        8.665685415267944,
+        7.0,
+        0.4000000059604645
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "low_stair_table",
+      "between": [
+        "/Room/Furniture/table_01",
+        "/Room/stair_platform_ramp"
+      ],
+      "opening_m": 3.061285299062729,
+      "centreline_xy": [
+        [
+          -5.650000011920929,
+          -0.26935734450817117
+        ],
+        [
+          -3.8358852873043823,
+          -0.26935734450817117
+        ]
+      ]
+    },
+    {
+      "id": "main_stair_table",
+      "between": [
+        "/Room/staircase",
+        "/Room/Furniture/table_02"
+      ],
+      "opening_m": 4.0146324467659,
+      "centreline_xy": [
+        [
+          8.349999994039536,
+          0.9926837885379793
+        ],
+        [
+          9.650000005960464,
+          0.9926837885379793
+        ]
+      ]
+    }
+  ],
+  "layout_translations": {
+    "/Room/cube1": [
+      0.7892905235290526,
+      -0.8580952644348142,
+      0.0
+    ],
+    "/Room/cube1_01": [
+      0.06910219192504885,
+      -0.02146940529346466,
+      0.0
+    ],
+    "/Room/cube2": [
+      0.4530484199523925,
+      -0.5218539237976073,
+      0.0
+    ],
+    "/Room/cube2_01": [
+      -0.10094194412231443,
+      0.656363010406494,
+      0.0
+    ],
+    "/Room/cube2_02": [
+      0.520911407470703,
+      0.638341999053955,
+      0.0
+    ],
+    "/Room/stair_platform_ramp": [
+      -0.8752617845730588,
+      0.3268808841705321,
+      0.0
+    ],
+    "/Room/staircase": [
+      1.518413162231445,
+      -0.394105405807495,
+      0.0
+    ]
+  },
+  "extras": [
+    {
+      "id": "pedestrian_01",
+      "kind": "pedestrian",
+      "asset": "pedestrian_standing.usda",
+      "xy": [
+        -10.4,
+        3.9
+      ],
+      "yaw": -30,
+      "prims": [
+        "/Room/Extras/pedestrian_01/Jacket",
+        "/Room/Extras/pedestrian_01/Trousers",
+        "/Room/Extras/pedestrian_01/HeadAndHands",
+        "/Room/Extras/pedestrian_01/HairAndShoes"
+      ],
+      "min_m": [
+        -10.627982549315123,
+        3.6479177641234246,
+        0.0
+      ],
+      "max_m": [
+        -10.2165839878661,
+        4.179718301572121,
+        1.7200000286102295
+      ],
+      "min_gap_m": 1.7739631963208007
+    },
+    {
+      "id": "pedestrian_02",
+      "kind": "pedestrian",
+      "asset": "pedestrian_stride.usda",
+      "xy": [
+        -7.6,
+        -0.6
+      ],
+      "yaw": 63,
+      "prims": [
+        "/Room/Extras/pedestrian_02/Jacket",
+        "/Room/Extras/pedestrian_02/Trousers",
+        "/Room/Extras/pedestrian_02/HeadAndHands",
+        "/Room/Extras/pedestrian_02/HairAndShoes"
+      ],
+      "min_m": [
+        -7.928163315958878,
+        -0.9419684179273486,
+        0.0
+      ],
+      "max_m": [
+        -7.205971667459625,
+        -0.25892257712548417,
+        1.7200000286102295
+      ],
+      "min_gap_m": 1.7126307856063663
+    },
+    {
+      "id": "pedestrian_03",
+      "kind": "pedestrian",
+      "asset": "pedestrian_standing.usda",
+      "xy": [
+        -3.1,
+        -4.0
+      ],
+      "yaw": 150,
+      "prims": [
+        "/Room/Extras/pedestrian_03/Jacket",
+        "/Room/Extras/pedestrian_03/Trousers",
+        "/Room/Extras/pedestrian_03/HeadAndHands",
+        "/Room/Extras/pedestrian_03/HairAndShoes"
+      ],
+      "min_m": [
+        -3.2834160121339004,
+        -4.279718301572122,
+        0.0
+      ],
+      "max_m": [
+        -2.872017450684879,
+        -3.7479177641234247,
+        1.7200000286102295
+      ],
+      "min_gap_m": 1.2587987065886255
+    },
+    {
+      "id": "pedestrian_04",
+      "kind": "pedestrian",
+      "asset": "pedestrian_stride.usda",
+      "xy": [
+        1.52,
+        3.0
+      ],
+      "yaw": -45,
+      "prims": [
+        "/Room/Extras/pedestrian_04/Jacket",
+        "/Room/Extras/pedestrian_04/Trousers",
+        "/Room/Extras/pedestrian_04/HeadAndHands",
+        "/Room/Extras/pedestrian_04/HairAndShoes"
+      ],
+      "min_m": [
+        1.2150307462882195,
+        2.5603187869048654,
+        0.0
+      ],
+      "max_m": [
+        1.819813276951117,
+        3.333684944736753,
+        1.7200000286102295
+      ],
+      "min_gap_m": 1.1930516732785283
+    },
+    {
+      "id": "pedestrian_05",
+      "kind": "pedestrian",
+      "asset": "pedestrian_standing.usda",
+      "xy": [
+        5.4,
+        -1.8
+      ],
+      "yaw": 90,
+      "prims": [
+        "/Room/Extras/pedestrian_05/Jacket",
+        "/Room/Extras/pedestrian_05/Trousers",
+        "/Room/Extras/pedestrian_05/HeadAndHands",
+        "/Room/Extras/pedestrian_05/HairAndShoes"
+      ],
+      "min_m": [
+        5.122789764404297,
+        -1.9749999970197678,
+        0.0
+      ],
+      "max_m": [
+        5.6772102355957035,
+        -1.6700000047683716,
+        1.7200000286102295
+      ],
+      "min_gap_m": 1.605906559034015
+    },
+    {
+      "id": "pedestrian_06",
+      "kind": "pedestrian",
+      "asset": "pedestrian_stride.usda",
+      "xy": [
+        10.9,
+        1.3
+      ],
+      "yaw": 165,
+      "prims": [
+        "/Room/Extras/pedestrian_06/Jacket",
+        "/Room/Extras/pedestrian_06/Trousers",
+        "/Room/Extras/pedestrian_06/HeadAndHands",
+        "/Room/Extras/pedestrian_06/HairAndShoes"
+      ],
+      "min_m": [
+        10.549844416111796,
+        0.9921027390980581,
+        0.0
+      ],
+      "max_m": [
+        11.251121497278582,
+        1.642690194881462,
+        1.7200000286102295
+      ],
+      "min_gap_m": 1.7788850741371616
+    },
+    {
+      "id": "small_box_01",
+      "kind": "small_box",
+      "asset": "small_box.usda",
+      "xy": [
+        -11.0,
+        -6.4
+      ],
+      "yaw": 20,
+      "prims": [
+        "/Room/Extras/small_box_01/Left",
+        "/Room/Extras/small_box_01/Tape",
+        "/Room/Extras/small_box_01/Right"
+      ],
+      "min_m": [
+        -11.255478876473388,
+        -6.631571977724094,
+        -5.960464483090178e-09
+      ],
+      "max_m": [
+        -10.744521123526612,
+        -6.168428022275907,
+        0.3000000059604645
+      ],
+      "min_gap_m": 1.3092422667471544
+    },
+    {
+      "id": "small_box_02",
+      "kind": "small_box",
+      "asset": "small_box.usda",
+      "xy": [
+        -8.0,
+        2.3
+      ],
+      "yaw": 0,
+      "prims": [
+        "/Room/Extras/small_box_02/Left",
+        "/Room/Extras/small_box_02/Tape",
+        "/Room/Extras/small_box_02/Right"
+      ],
+      "min_m": [
+        -8.210000001204014,
+        2.1299999982118605,
+        -5.960464483090178e-09
+      ],
+      "max_m": [
+        -7.789999998795986,
+        2.470000001788139,
+        0.3000000059604645
+      ],
+      "min_gap_m": 1.3727438712236593
+    },
+    {
+      "id": "small_box_03",
+      "kind": "small_box",
+      "asset": "small_box.usda",
+      "xy": [
+        -5.2,
+        4.6
+      ],
+      "yaw": 35,
+      "prims": [
+        "/Room/Extras/small_box_03/Left",
+        "/Room/Extras/small_box_03/Tape",
+        "/Room/Extras/small_box_03/Right"
+      ],
+      "min_m": [
+        -5.469529925492271,
+        4.340293098681799,
+        -5.960464483090178e-09
+      ],
+      "max_m": [
+        -4.9304700745077294,
+        4.859706901318201,
+        0.3000000059604645
+      ],
+      "min_gap_m": 1.6790077936586054
+    },
+    {
+      "id": "small_box_04",
+      "kind": "small_box",
+      "asset": "small_box.usda",
+      "xy": [
+        -2.5,
+        1.5
+      ],
+      "yaw": 0,
+      "prims": [
+        "/Room/Extras/small_box_04/Left",
+        "/Room/Extras/small_box_04/Tape",
+        "/Room/Extras/small_box_04/Right"
+      ],
+      "min_m": [
+        -2.7100000012040137,
+        1.3299999982118607,
+        -5.960464483090178e-09
+      ],
+      "max_m": [
+        -2.2899999987959863,
+        1.6700000017881393,
+        0.3000000059604645
+      ],
+      "min_gap_m": 1.1458621187251754
+    },
+    {
+      "id": "small_box_05",
+      "kind": "small_box",
+      "asset": "small_box.usda",
+      "xy": [
+        1.1,
+        -6.8
+      ],
+      "yaw": -15,
+      "prims": [
+        "/Room/Extras/small_box_05/Left",
+        "/Room/Extras/small_box_05/Tape",
+        "/Room/Extras/small_box_05/Right"
+      ],
+      "min_m": [
+        0.8531563371860746,
+        -7.018559391979503,
+        -5.960464483090178e-09
+      ],
+      "max_m": [
+        1.3468436628139258,
+        -6.581440608020497,
+        0.3000000059604645
+      ],
+      "min_gap_m": 1.7621338213998576
+    },
+    {
+      "id": "small_box_06",
+      "kind": "small_box",
+      "asset": "small_box.usda",
+      "xy": [
+        4.1,
+        6.9
+      ],
+      "yaw": 0,
+      "prims": [
+        "/Room/Extras/small_box_06/Left",
+        "/Room/Extras/small_box_06/Tape",
+        "/Room/Extras/small_box_06/Right"
+      ],
+      "min_m": [
+        3.889999998795986,
+        6.729999998211861,
+        -5.960464483090178e-09
+      ],
+      "max_m": [
+        4.310000001204013,
+        7.07000000178814,
+        0.3000000059604645
+      ],
+      "min_gap_m": 1.342385934255548
+    },
+    {
+      "id": "small_box_07",
+      "kind": "small_box",
+      "asset": "small_box.usda",
+      "xy": [
+        7.3,
+        -5.8
+      ],
+      "yaw": 25,
+      "prims": [
+        "/Room/Extras/small_box_07/Left",
+        "/Room/Extras/small_box_07/Tape",
+        "/Room/Extras/small_box_07/Right"
+      ],
+      "min_m": [
+        7.037830258379477,
+        -6.04282216089122,
+        -5.960464483090178e-09
+      ],
+      "max_m": [
+        7.562169741620522,
+        -5.55717783910878,
+        0.3000000059604645
+      ],
+      "min_gap_m": 1.637830252419013
+    },
+    {
+      "id": "small_box_08",
+      "kind": "small_box",
+      "asset": "small_box.usda",
+      "xy": [
+        11.6,
+        -4.4
+      ],
+      "yaw": 0,
+      "prims": [
+        "/Room/Extras/small_box_08/Left",
+        "/Room/Extras/small_box_08/Tape",
+        "/Room/Extras/small_box_08/Right"
+      ],
+      "min_m": [
+        11.389999998795986,
+        -4.57000000178814,
+        -5.960464483090178e-09
+      ],
+      "max_m": [
+        11.810000001204013,
+        -4.229999998211861,
+        0.3000000059604645
+      ],
+      "min_gap_m": 1.5299999922513958
+    },
+    {
+      "id": "large_box_01",
+      "kind": "large_box",
+      "asset": "large_box.usda",
+      "xy": [
+        -10.2,
+        -2.46
+      ],
+      "yaw": 0,
+      "prims": [
+        "/Room/Extras/large_box_01/Left",
+        "/Room/Extras/large_box_01/Tape",
+        "/Room/Extras/large_box_01/Right"
+      ],
+      "min_m": [
+        -10.630000000691414,
+        -2.790000013113022,
+        -1.1920928910669204e-08
+      ],
+      "max_m": [
+        -9.769999999308585,
+        -2.129999986886978,
+        1.100000011920929
+      ],
+      "min_gap_m": 1.1470007283782682
+    },
+    {
+      "id": "large_box_02",
+      "kind": "large_box",
+      "asset": "large_box.usda",
+      "xy": [
+        -5.0,
+        -5.8
+      ],
+      "yaw": 15,
+      "prims": [
+        "/Room/Extras/large_box_02/Left",
+        "/Room/Extras/large_box_02/Tape",
+        "/Room/Extras/large_box_02/Right"
+      ],
+      "min_m": [
+        -5.500758394249885,
+        -6.230047724914634,
+        -1.1920928910669204e-08
+      ],
+      "max_m": [
+        -4.499241605750115,
+        -5.369952275085366,
+        1.100000011920929
+      ],
+      "min_gap_m": 1.2048372937283403
+    },
+    {
+      "id": "large_box_03",
+      "kind": "large_box",
+      "asset": "large_box.usda",
+      "xy": [
+        -3.9,
+        6.85
+      ],
+      "yaw": 90,
+      "prims": [
+        "/Room/Extras/large_box_03/Left",
+        "/Room/Extras/large_box_03/Tape",
+        "/Room/Extras/large_box_03/Right"
+      ],
+      "min_m": [
+        -4.230000013113022,
+        6.419999999308586,
+        -1.1920928910669204e-08
+      ],
+      "max_m": [
+        -3.569999986886978,
+        7.280000000691413,
+        1.100000011920929
+      ],
+      "min_gap_m": 1.1699999809265136
+    },
+    {
+      "id": "large_box_04",
+      "kind": "large_box",
+      "asset": "large_box.usda",
+      "xy": [
+        3.0,
+        -1.2
+      ],
+      "yaw": -20,
+      "prims": [
+        "/Room/Extras/large_box_04/Left",
+        "/Room/Extras/large_box_04/Tape",
+        "/Room/Extras/large_box_04/Right"
+      ],
+      "min_m": [
+        2.4830655206299546,
+        -1.6571672390480745,
+        -1.1920928910669204e-08
+      ],
+      "max_m": [
+        3.5169344793700454,
+        -0.7428327609519254,
+        1.100000011920929
+      ],
+      "min_gap_m": 1.2114860000722742
+    },
+    {
+      "id": "large_box_05",
+      "kind": "large_box",
+      "asset": "large_box.usda",
+      "xy": [
+        7.05,
+        1.65
+      ],
+      "yaw": 0,
+      "prims": [
+        "/Room/Extras/large_box_05/Left",
+        "/Room/Extras/large_box_05/Tape",
+        "/Room/Extras/large_box_05/Right"
+      ],
+      "min_m": [
+        6.619999999308586,
+        1.319999986886978,
+        -1.1920928910669204e-08
+      ],
+      "max_m": [
+        7.480000000691414,
+        1.9800000131130218,
+        1.100000011920929
+      ],
+      "min_gap_m": 1.419999999308586
+    },
+    {
+      "id": "large_box_06",
+      "kind": "large_box",
+      "asset": "large_box.usda",
+      "xy": [
+        11.5,
+        4.4
+      ],
+      "yaw": 90,
+      "prims": [
+        "/Room/Extras/large_box_06/Left",
+        "/Room/Extras/large_box_06/Tape",
+        "/Room/Extras/large_box_06/Right"
+      ],
+      "min_m": [
+        11.169999986886978,
+        3.9699999993085866,
+        -1.1920928910669204e-08
+      ],
+      "max_m": [
+        11.830000013113022,
+        4.830000000691414,
+        1.100000011920929
+      ],
+      "min_gap_m": 1.480810584450775
+    }
+  ]
+}

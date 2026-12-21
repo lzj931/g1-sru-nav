@@ -1,0 +1,11 @@
+{
+  "scene_id": "lab_room_compact_spread4e_mixed",
+  "added_objects": {
+    "pedestrian": 6,
+    "small_box": 8,
+    "large_box": 6
+  },
+  "min_added_gap_m": 1.1458621187251754,
+  "geometry_count": 242,
+  "forced_bypass_primitives": 232
+}

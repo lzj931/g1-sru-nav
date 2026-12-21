@@ -1,0 +1,72 @@
+#usda 1.0
+(
+    defaultPrim = "Room"
+    metersPerUnit = 1
+    upAxis = "Z"
+    documentation = "Open-top closed room, exterior 19.0m x 11.0m (4x area of 9.5x5.5), wall 3m, static collider cubes."
+)
+
+def Xform "Room" (
+    kind = "component"
+)
+{
+    def Cube "Floor" (
+        prepend apiSchemas = ["PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        uniform bool physics:collisionEnabled = true
+        color3f[] primvars:displayColor = [(0.660, 0.730, 0.790)]
+        double3 xformOp:translate = (0.00000, 0.00000, -0.10000)
+        float3 xformOp:scale = (19.00000, 11.00000, 0.20000)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "Wall_Back" (
+        prepend apiSchemas = ["PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        uniform bool physics:collisionEnabled = true
+        color3f[] primvars:displayColor = [(0.880, 0.880, 0.890)]
+        double3 xformOp:translate = (0.00000, 5.45000, 1.50000)
+        float3 xformOp:scale = (19.00000, 0.10000, 3.00000)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "Wall_Left" (
+        prepend apiSchemas = ["PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        uniform bool physics:collisionEnabled = true
+        color3f[] primvars:displayColor = [(0.880, 0.880, 0.890)]
+        double3 xformOp:translate = (-9.45000, 0.00000, 1.50000)
+        float3 xformOp:scale = (0.10000, 10.80000, 3.00000)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "Wall_Right" (
+        prepend apiSchemas = ["PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        uniform bool physics:collisionEnabled = true
+        color3f[] primvars:displayColor = [(0.880, 0.880, 0.890)]
+        double3 xformOp:translate = (9.45000, 0.00000, 1.50000)
+        float3 xformOp:scale = (0.10000, 10.80000, 3.00000)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "Wall_Front" (
+        prepend apiSchemas = ["PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        uniform bool physics:collisionEnabled = true
+        color3f[] primvars:displayColor = [(0.880, 0.880, 0.890)]
+        double3 xformOp:translate = (0.00000, -5.45000, 1.50000)
+        float3 xformOp:scale = (19.00000, 0.10000, 3.00000)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+}

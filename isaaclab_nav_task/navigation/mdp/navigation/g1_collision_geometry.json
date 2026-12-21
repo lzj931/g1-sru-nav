@@ -1,0 +1,1724 @@
+{
+  "bodies": {
+    "left_ankle_roll_link": {
+      "bbox_circumscribed_sphere": {
+        "center": [
+          0.044999999925494194,
+          0.0,
+          -0.02175000007264316
+        ],
+        "radius": 0.10677341679622629
+      },
+      "bounds_center": [
+        0.044999999925494194,
+        0.0,
+        -0.02175000007264316
+      ],
+      "bounds_half_extents": [
+        0.10000000055879354,
+        0.03499999921768904,
+        0.013249999145045877
+      ],
+      "bounds_max": [
+        0.14500000048428774,
+        0.03499999921768904,
+        -0.008500000927597284
+      ],
+      "bounds_min": [
+        -0.05500000063329935,
+        -0.03499999921768904,
+        -0.03499999921768904
+      ],
+      "capsules": [],
+      "colliders": [
+        {
+          "authoring_layer": "isaaclab_nav_task/navigation/assets/data/Robots/g1_29dof_rev_1_0/configuration/g1_29dof_rev_1_0_base.usd",
+          "body_prim_path": "/g1_29dof_rev_1_0/left_ankle_roll_link",
+          "bounds_max": [
+            0.11000000312924385,
+            0.029999999329447746,
+            -0.008500000927597284
+          ],
+          "bounds_min": [
+            -0.04000000283122063,
+            -0.029999999329447746,
+            -0.023500000592321157
+          ],
+          "box_axes_rows": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "box_center": [
+            0.03500000014901161,
+            0.0,
+            -0.01600000075995922
+          ],
+          "box_dimensions": [
+            0.15000000596046448,
+            0.05999999865889549,
+            0.014999999664723873
+          ],
+          "center": [
+            0.03500000014901161,
+            0.0,
+            -0.01600000075995922
+          ],
+          "collision_enabled": true,
+          "local_to_body_matrix_rows": [
+            [
+              0.15000000596046448,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.05999999865889549,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.014999999664723873,
+              0.0
+            ],
+            [
+              0.03500000014901161,
+              0.0,
+              -0.01600000075995922,
+              1.0
+            ]
+          ],
+          "prim_path": "/g1_29dof_rev_1_0/left_ankle_roll_link/collisions/mesh_0/box",
+          "type": "Cube"
+        },
+        {
+          "authoring_layer": "isaaclab_nav_task/navigation/assets/data/Robots/g1_29dof_rev_1_0/configuration/g1_29dof_rev_1_0_base.usd",
+          "body_prim_path": "/g1_29dof_rev_1_0/left_ankle_roll_link",
+          "bounds_max": [
+            -0.04500000085681677,
+            0.03000000026077032,
+            -0.024999999441206455
+          ],
+          "bounds_min": [
+            -0.05500000063329935,
+            0.02000000048428774,
+            -0.03499999921768904
+          ],
+          "center": [
+            -0.05000000074505806,
+            0.02500000037252903,
+            -0.029999999329447746
+          ],
+          "collision_enabled": true,
+          "local_to_body_matrix_rows": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -0.05000000074505806,
+              0.02500000037252903,
+              -0.029999999329447746,
+              1.0
+            ]
+          ],
+          "prim_path": "/g1_29dof_rev_1_0/left_ankle_roll_link/collisions/mesh_1/sphere",
+          "sphere_center": [
+            -0.05000000074505806,
+            0.02500000037252903,
+            -0.029999999329447746
+          ],
+          "sphere_radius": 0.004999999888241291,
+          "type": "Sphere"
+        },
+        {
+          "authoring_layer": "isaaclab_nav_task/navigation/assets/data/Robots/g1_29dof_rev_1_0/configuration/g1_29dof_rev_1_0_base.usd",
+          "body_prim_path": "/g1_29dof_rev_1_0/left_ankle_roll_link",
+          "bounds_max": [
+            -0.04500000085681677,
+            -0.02000000048428774,
+            -0.024999999441206455
+          ],
+          "bounds_min": [
+            -0.05500000063329935,
+            -0.03000000026077032,
+            -0.03499999921768904
+          ],
+          "center": [
+            -0.05000000074505806,
+            -0.02500000037252903,
+            -0.029999999329447746
+          ],
+          "collision_enabled": true,
+          "local_to_body_matrix_rows": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -0.05000000074505806,
+              -0.02500000037252903,
+              -0.029999999329447746,
+              1.0
+            ]
+          ],
+          "prim_path": "/g1_29dof_rev_1_0/left_ankle_roll_link/collisions/mesh_2/sphere",
+          "sphere_center": [
+            -0.05000000074505806,
+            -0.02500000037252903,
+            -0.029999999329447746
+          ],
+          "sphere_radius": 0.004999999888241291,
+          "type": "Sphere"
+        },
+        {
+          "authoring_layer": "isaaclab_nav_task/navigation/assets/data/Robots/g1_29dof_rev_1_0/configuration/g1_29dof_rev_1_0_base.usd",
+          "body_prim_path": "/g1_29dof_rev_1_0/left_ankle_roll_link",
+          "bounds_max": [
+            0.12499999720603228,
+            0.03499999921768904,
+            -0.024999999441206455
+          ],
+          "bounds_min": [
+            0.1149999974295497,
+            0.024999999441206455,
+            -0.03499999921768904
+          ],
+          "center": [
+            0.11999999731779099,
+            0.029999999329447746,
+            -0.029999999329447746
+          ],
+          "collision_enabled": true,
+          "local_to_body_matrix_rows": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.11999999731779099,
+              0.029999999329447746,
+              -0.029999999329447746,
+              1.0
+            ]
+          ],
+          "prim_path": "/g1_29dof_rev_1_0/left_ankle_roll_link/collisions/mesh_3/sphere",
+          "sphere_center": [
+            0.11999999731779099,
+            0.029999999329447746,
+            -0.029999999329447746
+          ],
+          "sphere_radius": 0.004999999888241291,
+          "type": "Sphere"
+        },
+        {
+          "authoring_layer": "isaaclab_nav_task/navigation/assets/data/Robots/g1_29dof_rev_1_0/configuration/g1_29dof_rev_1_0_base.usd",
+          "body_prim_path": "/g1_29dof_rev_1_0/left_ankle_roll_link",
+          "bounds_max": [
+            0.12499999720603228,
+            -0.024999999441206455,
+            -0.024999999441206455
+          ],
+          "bounds_min": [
+            0.1149999974295497,
+            -0.03499999921768904,
+            -0.03499999921768904
+          ],
+          "center": [
+            0.11999999731779099,
+            -0.029999999329447746,
+            -0.029999999329447746
+          ],
+          "collision_enabled": true,
+          "local_to_body_matrix_rows": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.11999999731779099,
+              -0.029999999329447746,
+              -0.029999999329447746,
+              1.0
+            ]
+          ],
+          "prim_path": "/g1_29dof_rev_1_0/left_ankle_roll_link/collisions/mesh_4/sphere",
+          "sphere_center": [
+            0.11999999731779099,
+            -0.029999999329447746,
+            -0.029999999329447746
+          ],
+          "sphere_radius": 0.004999999888241291,
+          "type": "Sphere"
+        },
+        {
+          "authoring_layer": "isaaclab_nav_task/navigation/assets/data/Robots/g1_29dof_rev_1_0/configuration/g1_29dof_rev_1_0_base.usd",
+          "body_prim_path": "/g1_29dof_rev_1_0/left_ankle_roll_link",
+          "bounds_max": [
+            0.14500000048428774,
+            0.004999999888241291,
+            -0.023000000976026058
+          ],
+          "bounds_min": [
+            0.13500000070780516,
+            -0.004999999888241291,
+            -0.03300000075250864
+          ],
+          "center": [
+            0.14000000059604645,
+            0.0,
+            -0.02800000086426735
+          ],
+          "collision_enabled": true,
+          "local_to_body_matrix_rows": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.14000000059604645,
+              0.0,
+              -0.02800000086426735,
+              1.0
+            ]
+          ],
+          "prim_path": "/g1_29dof_rev_1_0/left_ankle_roll_link/collisions/mesh_5/sphere",
+          "sphere_center": [
+            0.14000000059604645,
+            0.0,
+            -0.02800000086426735
+          ],
+          "sphere_radius": 0.004999999888241291,
+          "type": "Sphere"
+        }
+      ]
+    },
+    "left_hip_pitch_link": {
+      "bbox_circumscribed_sphere": {
+        "center": [
+          -0.0010376684367656708,
+          0.05440540713640354,
+          -0.02146141603589058
+        ],
+        "radius": 0.08704417231410512
+      },
+      "bounds_center": [
+        -0.0010376684367656708,
+        0.05440540713640354,
+        -0.02146141603589058
+      ],
+      "bounds_half_extents": [
+        0.04127836227416992,
+        0.04940540707287886,
+        0.05858233943581581
+      ],
+      "bounds_max": [
+        0.04024069383740425,
+        0.1038108142092824,
+        0.03712092339992523
+      ],
+      "bounds_min": [
+        -0.04231603071093559,
+        0.005000000063524676,
+        -0.08004375547170639
+      ],
+      "capsules": [],
+      "colliders": [
+        {
+          "authoring_layer": "isaaclab_nav_task/navigation/assets/data/Robots/g1_29dof_rev_1_0/configuration/g1_29dof_rev_1_0_base.usd",
+          "body_prim_path": "/g1_29dof_rev_1_0/left_hip_pitch_link",
+          "bounds_max": [
+            0.04024069383740425,
+            0.1038108142092824,
+            0.03712092339992523
+          ],
+          "bounds_min": [
+            -0.04231603071093559,
+            0.005000000063524676,
+            -0.08004375547170639
+          ],
+          "center": [
+            0.0,
+            0.004999999888241291,
+            0.0
+          ],
+          "collision_enabled": true,
+          "local_to_body_matrix_rows": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.004999999888241291,
+              0.0,
+              1.0
+            ]
+          ],
+          "physics_approximation": "convexHull",
+          "prim_path": "/g1_29dof_rev_1_0/left_hip_pitch_link/collisions/left_hip_pitch_link/mesh",
+          "source_point_count": 10896,
+          "type": "Mesh"
+        }
+      ]
+    },
+    "left_hip_yaw_link": {
+      "bbox_circumscribed_sphere": {
+        "center": [
+          -0.037432316690683365,
+          -0.0010419618338346481,
+          -0.11311538909032892
+        ],
+        "radius": 0.15109049863193388
+      },
+      "bounds_center": [
+        -0.037432316690683365,
+        -0.0010419618338346481,
+        -0.11311538909032892
+      ],
+      "bounds_half_extents": [
+        0.08981699869036674,
+        0.04434132017195225,
+        0.11311539616033484
+      ],
+      "bounds_max": [
+        0.05238468199968338,
+        0.0432993583381176,
+        7.070005914044941e-09
+      ],
+      "bounds_min": [
+        -0.1272493153810501,
+        -0.045383282005786896,
+        -0.22623078525066376
+      ],
+      "capsules": [],
+      "colliders": [
+        {
+          "authoring_layer": "isaaclab_nav_task/navigation/assets/data/Robots/g1_29dof_rev_1_0/configuration/g1_29dof_rev_1_0_base.usd",
+          "body_prim_path": "/g1_29dof_rev_1_0/left_hip_yaw_link",
+          "bounds_max": [
+            0.05238468199968338,
+            0.0432993583381176,
+            7.070005914044941e-09
+          ],
+          "bounds_min": [
+            -0.1272493153810501,
+            -0.045383282005786896,
+            -0.22623078525066376
+          ],
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "collision_enabled": true,
+          "local_to_body_matrix_rows": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "physics_approximation": "convexHull",
+          "prim_path": "/g1_29dof_rev_1_0/left_hip_yaw_link/collisions/left_hip_yaw_link/mesh",
+          "source_point_count": 17772,
+          "type": "Mesh"
+        }
+      ]
+    },
+    "left_knee_link": {
+      "bbox_circumscribed_sphere": {
+        "center": [
+          0.025966673677220907,
+          0.0,
+          -0.15225062451272708
+        ],
+        "radius": 0.1341422594980713
+      },
+      "bounds_center": [
+        0.025966673677220907,
+        0.0,
+        -0.15225062451272708
+      ],
+      "bounds_half_extents": [
+        0.04896667372192439,
+        0.023000000044703484,
+        0.1227493814477374
+      ],
+      "bounds_max": [
+        0.0749333473991453,
+        0.023000000044703484,
+        -0.02950124306498969
+      ],
+      "bounds_min": [
+        -0.023000000044703484,
+        -0.023000000044703484,
+        -0.2750000059604645
+      ],
+      "capsules": [
+        {
+          "approximation": "Capsule contains the finite source cylinder; rounded ends extend beyond its flat caps.",
+          "end": [
+            0.0,
+            0.0,
+            -0.125
+          ],
+          "margin": 0.01,
+          "radius": 0.023000000044703484,
+          "recommended_radius_with_margin": 0.033000000044703486,
+          "source_prim_path": "/g1_29dof_rev_1_0/left_knee_link/collisions/mesh_0/cylinder",
+          "start": [
+            0.0,
+            0.0,
+            -0.2750000059604645
+          ]
+        },
+        {
+          "approximation": "Capsule contains the finite source cylinder; rounded ends extend beyond its flat caps.",
+          "end": [
+            0.0649833056084955,
+            0.0,
+            -0.030499573618450848
+          ],
+          "margin": 0.01,
+          "radius": 0.009999999776482582,
+          "recommended_radius_with_margin": 0.019999999776482584,
+          "source_prim_path": "/g1_29dof_rev_1_0/left_knee_link/collisions/mesh_1/cylinder",
+          "start": [
+            0.04501669379545806,
+            0.0,
+            -0.229500416844806
+          ]
+        }
+      ],
+      "colliders": [
+        {
+          "authoring_layer": "isaaclab_nav_task/navigation/assets/data/Robots/g1_29dof_rev_1_0/configuration/g1_29dof_rev_1_0_base.usd",
+          "body_prim_path": "/g1_29dof_rev_1_0/left_knee_link",
+          "bounds_max": [
+            0.023000000044703484,
+            0.023000000044703484,
+            -0.125
+          ],
+          "bounds_min": [
+            -0.023000000044703484,
+            -0.023000000044703484,
+            -0.2750000059604645
+          ],
+          "center": [
+            0.0,
+            0.0,
+            -0.20000000298023224
+          ],
+          "collision_enabled": true,
+          "cylinder_axis": "Z",
+          "cylinder_axis_end": [
+            0.0,
+            0.0,
+            -0.125
+          ],
+          "cylinder_axis_start": [
+            0.0,
+            0.0,
+            -0.2750000059604645
+          ],
+          "cylinder_height": 0.15000000596046448,
+          "cylinder_radius": 0.023000000044703484,
+          "local_to_body_matrix_rows": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -0.20000000298023224,
+              1.0
+            ]
+          ],
+          "prim_path": "/g1_29dof_rev_1_0/left_knee_link/collisions/mesh_0/cylinder",
+          "type": "Cylinder"
+        },
+        {
+          "authoring_layer": "isaaclab_nav_task/navigation/assets/data/Robots/g1_29dof_rev_1_0/configuration/g1_29dof_rev_1_0_base.usd",
+          "body_prim_path": "/g1_29dof_rev_1_0/left_knee_link",
+          "bounds_max": [
+            0.0749333473991453,
+            0.009999999776482582,
+            -0.02950124306498969
+          ],
+          "bounds_min": [
+            0.035066652004808255,
+            -0.009999999776482582,
+            -0.23049874739826715
+          ],
+          "center": [
+            0.054999999701976776,
+            0.0,
+            -0.12999999523162842
+          ],
+          "collision_enabled": true,
+          "cylinder_axis": "Z",
+          "cylinder_axis_end": [
+            0.0649833056084955,
+            0.0,
+            -0.030499573618450848
+          ],
+          "cylinder_axis_start": [
+            0.04501669379545806,
+            0.0,
+            -0.229500416844806
+          ],
+          "cylinder_height": 0.20000000298023224,
+          "cylinder_radius": 0.009999999776482582,
+          "local_to_body_matrix_rows": [
+            [
+              0.9950042013050577,
+              0.0,
+              -0.09983305757755868,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.09983305757755868,
+              0.0,
+              0.9950042013050577,
+              0.0
+            ],
+            [
+              0.054999999701976776,
+              0.0,
+              -0.12999999523162842,
+              1.0
+            ]
+          ],
+          "prim_path": "/g1_29dof_rev_1_0/left_knee_link/collisions/mesh_1/cylinder",
+          "type": "Cylinder"
+        }
+      ]
+    },
+    "pelvis": {
+      "bbox_circumscribed_sphere": {
+        "center": [
+          0.0016515962779521942,
+          7.826834917068481e-06,
+          -0.08988468907773495
+        ],
+        "radius": 0.10965936743722375
+      },
+      "bounds_center": [
+        0.0016515962779521942,
+        7.826834917068481e-06,
+        -0.08988468907773495
+      ],
+      "bounds_half_extents": [
+        0.05977964773774147,
+        0.06776856258511543,
+        0.06212078966200352
+      ],
+      "bounds_max": [
+        0.061431244015693665,
+        0.0677763894200325,
+        -0.02776389941573143
+      ],
+      "bounds_min": [
+        -0.058128051459789276,
+        -0.06776073575019836,
+        -0.15200547873973846
+      ],
+      "capsules": [],
+      "colliders": [
+        {
+          "authoring_layer": "isaaclab_nav_task/navigation/assets/data/Robots/g1_29dof_rev_1_0/configuration/g1_29dof_rev_1_0_base.usd",
+          "body_prim_path": "/g1_29dof_rev_1_0/pelvis",
+          "bounds_max": [
+            0.061431244015693665,
+            0.0677763894200325,
+            -0.02776389941573143
+          ],
+          "bounds_min": [
+            -0.058128051459789276,
+            -0.06776073575019836,
+            -0.15200547873973846
+          ],
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "collision_enabled": true,
+          "local_to_body_matrix_rows": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "physics_approximation": "convexHull",
+          "prim_path": "/g1_29dof_rev_1_0/pelvis/collisions/pelvis_contour_link/mesh",
+          "source_point_count": 108306,
+          "type": "Mesh"
+        }
+      ]
+    },
+    "right_ankle_roll_link": {
+      "bbox_circumscribed_sphere": {
+        "center": [
+          0.044999999925494194,
+          0.0,
+          -0.02175000007264316
+        ],
+        "radius": 0.10677341679622629
+      },
+      "bounds_center": [
+        0.044999999925494194,
+        0.0,
+        -0.02175000007264316
+      ],
+      "bounds_half_extents": [
+        0.10000000055879354,
+        0.03499999921768904,
+        0.013249999145045877
+      ],
+      "bounds_max": [
+        0.14500000048428774,
+        0.03499999921768904,
+        -0.008500000927597284
+      ],
+      "bounds_min": [
+        -0.05500000063329935,
+        -0.03499999921768904,
+        -0.03499999921768904
+      ],
+      "capsules": [],
+      "colliders": [
+        {
+          "authoring_layer": "isaaclab_nav_task/navigation/assets/data/Robots/g1_29dof_rev_1_0/configuration/g1_29dof_rev_1_0_base.usd",
+          "body_prim_path": "/g1_29dof_rev_1_0/right_ankle_roll_link",
+          "bounds_max": [
+            0.11000000312924385,
+            0.029999999329447746,
+            -0.008500000927597284
+          ],
+          "bounds_min": [
+            -0.04000000283122063,
+            -0.029999999329447746,
+            -0.023500000592321157
+          ],
+          "box_axes_rows": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "box_center": [
+            0.03500000014901161,
+            0.0,
+            -0.01600000075995922
+          ],
+          "box_dimensions": [
+            0.15000000596046448,
+            0.05999999865889549,
+            0.014999999664723873
+          ],
+          "center": [
+            0.03500000014901161,
+            0.0,
+            -0.01600000075995922
+          ],
+          "collision_enabled": true,
+          "local_to_body_matrix_rows": [
+            [
+              0.15000000596046448,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.05999999865889549,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.014999999664723873,
+              0.0
+            ],
+            [
+              0.03500000014901161,
+              0.0,
+              -0.01600000075995922,
+              1.0
+            ]
+          ],
+          "prim_path": "/g1_29dof_rev_1_0/right_ankle_roll_link/collisions/mesh_0/box",
+          "type": "Cube"
+        },
+        {
+          "authoring_layer": "isaaclab_nav_task/navigation/assets/data/Robots/g1_29dof_rev_1_0/configuration/g1_29dof_rev_1_0_base.usd",
+          "body_prim_path": "/g1_29dof_rev_1_0/right_ankle_roll_link",
+          "bounds_max": [
+            -0.04500000085681677,
+            0.03000000026077032,
+            -0.024999999441206455
+          ],
+          "bounds_min": [
+            -0.05500000063329935,
+            0.02000000048428774,
+            -0.03499999921768904
+          ],
+          "center": [
+            -0.05000000074505806,
+            0.02500000037252903,
+            -0.029999999329447746
+          ],
+          "collision_enabled": true,
+          "local_to_body_matrix_rows": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -0.05000000074505806,
+              0.02500000037252903,
+              -0.029999999329447746,
+              1.0
+            ]
+          ],
+          "prim_path": "/g1_29dof_rev_1_0/right_ankle_roll_link/collisions/mesh_1/sphere",
+          "sphere_center": [
+            -0.05000000074505806,
+            0.02500000037252903,
+            -0.029999999329447746
+          ],
+          "sphere_radius": 0.004999999888241291,
+          "type": "Sphere"
+        },
+        {
+          "authoring_layer": "isaaclab_nav_task/navigation/assets/data/Robots/g1_29dof_rev_1_0/configuration/g1_29dof_rev_1_0_base.usd",
+          "body_prim_path": "/g1_29dof_rev_1_0/right_ankle_roll_link",
+          "bounds_max": [
+            -0.04500000085681677,
+            -0.02000000048428774,
+            -0.024999999441206455
+          ],
+          "bounds_min": [
+            -0.05500000063329935,
+            -0.03000000026077032,
+            -0.03499999921768904
+          ],
+          "center": [
+            -0.05000000074505806,
+            -0.02500000037252903,
+            -0.029999999329447746
+          ],
+          "collision_enabled": true,
+          "local_to_body_matrix_rows": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -0.05000000074505806,
+              -0.02500000037252903,
+              -0.029999999329447746,
+              1.0
+            ]
+          ],
+          "prim_path": "/g1_29dof_rev_1_0/right_ankle_roll_link/collisions/mesh_2/sphere",
+          "sphere_center": [
+            -0.05000000074505806,
+            -0.02500000037252903,
+            -0.029999999329447746
+          ],
+          "sphere_radius": 0.004999999888241291,
+          "type": "Sphere"
+        },
+        {
+          "authoring_layer": "isaaclab_nav_task/navigation/assets/data/Robots/g1_29dof_rev_1_0/configuration/g1_29dof_rev_1_0_base.usd",
+          "body_prim_path": "/g1_29dof_rev_1_0/right_ankle_roll_link",
+          "bounds_max": [
+            0.12499999720603228,
+            0.03499999921768904,
+            -0.024999999441206455
+          ],
+          "bounds_min": [
+            0.1149999974295497,
+            0.024999999441206455,
+            -0.03499999921768904
+          ],
+          "center": [
+            0.11999999731779099,
+            0.029999999329447746,
+            -0.029999999329447746
+          ],
+          "collision_enabled": true,
+          "local_to_body_matrix_rows": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.11999999731779099,
+              0.029999999329447746,
+              -0.029999999329447746,
+              1.0
+            ]
+          ],
+          "prim_path": "/g1_29dof_rev_1_0/right_ankle_roll_link/collisions/mesh_3/sphere",
+          "sphere_center": [
+            0.11999999731779099,
+            0.029999999329447746,
+            -0.029999999329447746
+          ],
+          "sphere_radius": 0.004999999888241291,
+          "type": "Sphere"
+        },
+        {
+          "authoring_layer": "isaaclab_nav_task/navigation/assets/data/Robots/g1_29dof_rev_1_0/configuration/g1_29dof_rev_1_0_base.usd",
+          "body_prim_path": "/g1_29dof_rev_1_0/right_ankle_roll_link",
+          "bounds_max": [
+            0.12499999720603228,
+            -0.024999999441206455,
+            -0.024999999441206455
+          ],
+          "bounds_min": [
+            0.1149999974295497,
+            -0.03499999921768904,
+            -0.03499999921768904
+          ],
+          "center": [
+            0.11999999731779099,
+            -0.029999999329447746,
+            -0.029999999329447746
+          ],
+          "collision_enabled": true,
+          "local_to_body_matrix_rows": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.11999999731779099,
+              -0.029999999329447746,
+              -0.029999999329447746,
+              1.0
+            ]
+          ],
+          "prim_path": "/g1_29dof_rev_1_0/right_ankle_roll_link/collisions/mesh_4/sphere",
+          "sphere_center": [
+            0.11999999731779099,
+            -0.029999999329447746,
+            -0.029999999329447746
+          ],
+          "sphere_radius": 0.004999999888241291,
+          "type": "Sphere"
+        },
+        {
+          "authoring_layer": "isaaclab_nav_task/navigation/assets/data/Robots/g1_29dof_rev_1_0/configuration/g1_29dof_rev_1_0_base.usd",
+          "body_prim_path": "/g1_29dof_rev_1_0/right_ankle_roll_link",
+          "bounds_max": [
+            0.14500000048428774,
+            0.004999999888241291,
+            -0.023000000976026058
+          ],
+          "bounds_min": [
+            0.13500000070780516,
+            -0.004999999888241291,
+            -0.03300000075250864
+          ],
+          "center": [
+            0.14000000059604645,
+            0.0,
+            -0.02800000086426735
+          ],
+          "collision_enabled": true,
+          "local_to_body_matrix_rows": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.14000000059604645,
+              0.0,
+              -0.02800000086426735,
+              1.0
+            ]
+          ],
+          "prim_path": "/g1_29dof_rev_1_0/right_ankle_roll_link/collisions/mesh_5/sphere",
+          "sphere_center": [
+            0.14000000059604645,
+            0.0,
+            -0.02800000086426735
+          ],
+          "sphere_radius": 0.004999999888241291,
+          "type": "Sphere"
+        }
+      ]
+    },
+    "right_hip_pitch_link": {
+      "bbox_circumscribed_sphere": {
+        "center": [
+          -0.0010376684367656708,
+          -0.05440540713640354,
+          -0.021461835131049156
+        ],
+        "radius": 0.08704389025585652
+      },
+      "bounds_center": [
+        -0.0010376684367656708,
+        -0.05440540713640354,
+        -0.021461835131049156
+      ],
+      "bounds_half_extents": [
+        0.04127836227416992,
+        0.04940540707287886,
+        0.058581920340657234
+      ],
+      "bounds_max": [
+        0.04024069383740425,
+        -0.005000000063524676,
+        0.03712008520960808
+      ],
+      "bounds_min": [
+        -0.04231603071093559,
+        -0.1038108142092824,
+        -0.08004375547170639
+      ],
+      "capsules": [],
+      "colliders": [
+        {
+          "authoring_layer": "isaaclab_nav_task/navigation/assets/data/Robots/g1_29dof_rev_1_0/configuration/g1_29dof_rev_1_0_base.usd",
+          "body_prim_path": "/g1_29dof_rev_1_0/right_hip_pitch_link",
+          "bounds_max": [
+            0.04024069383740425,
+            -0.005000000063524676,
+            0.03712008520960808
+          ],
+          "bounds_min": [
+            -0.04231603071093559,
+            -0.1038108142092824,
+            -0.08004375547170639
+          ],
+          "center": [
+            0.0,
+            -0.004999999888241291,
+            0.0
+          ],
+          "collision_enabled": true,
+          "local_to_body_matrix_rows": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              -0.004999999888241291,
+              0.0,
+              1.0
+            ]
+          ],
+          "physics_approximation": "convexHull",
+          "prim_path": "/g1_29dof_rev_1_0/right_hip_pitch_link/collisions/right_hip_pitch_link/mesh",
+          "source_point_count": 10872,
+          "type": "Mesh"
+        }
+      ]
+    },
+    "right_hip_yaw_link": {
+      "bbox_circumscribed_sphere": {
+        "center": [
+          -0.037432316690683365,
+          0.0010419618338346481,
+          -0.11311538909032892
+        ],
+        "radius": 0.15109049863193388
+      },
+      "bounds_center": [
+        -0.037432316690683365,
+        0.0010419618338346481,
+        -0.11311538909032892
+      ],
+      "bounds_half_extents": [
+        0.08981699869036674,
+        0.04434132017195225,
+        0.11311539616033484
+      ],
+      "bounds_max": [
+        0.05238468199968338,
+        0.045383282005786896,
+        7.070005914044941e-09
+      ],
+      "bounds_min": [
+        -0.1272493153810501,
+        -0.0432993583381176,
+        -0.22623078525066376
+      ],
+      "capsules": [],
+      "colliders": [
+        {
+          "authoring_layer": "isaaclab_nav_task/navigation/assets/data/Robots/g1_29dof_rev_1_0/configuration/g1_29dof_rev_1_0_base.usd",
+          "body_prim_path": "/g1_29dof_rev_1_0/right_hip_yaw_link",
+          "bounds_max": [
+            0.05238468199968338,
+            0.045383282005786896,
+            7.070005914044941e-09
+          ],
+          "bounds_min": [
+            -0.1272493153810501,
+            -0.0432993583381176,
+            -0.22623078525066376
+          ],
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "collision_enabled": true,
+          "local_to_body_matrix_rows": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "physics_approximation": "convexHull",
+          "prim_path": "/g1_29dof_rev_1_0/right_hip_yaw_link/collisions/right_hip_yaw_link/mesh",
+          "source_point_count": 17772,
+          "type": "Mesh"
+        }
+      ]
+    },
+    "right_knee_link": {
+      "bbox_circumscribed_sphere": {
+        "center": [
+          0.025966673677220907,
+          0.0,
+          -0.15225062451272708
+        ],
+        "radius": 0.1341422594980713
+      },
+      "bounds_center": [
+        0.025966673677220907,
+        0.0,
+        -0.15225062451272708
+      ],
+      "bounds_half_extents": [
+        0.04896667372192439,
+        0.023000000044703484,
+        0.1227493814477374
+      ],
+      "bounds_max": [
+        0.0749333473991453,
+        0.023000000044703484,
+        -0.02950124306498969
+      ],
+      "bounds_min": [
+        -0.023000000044703484,
+        -0.023000000044703484,
+        -0.2750000059604645
+      ],
+      "capsules": [
+        {
+          "approximation": "Capsule contains the finite source cylinder; rounded ends extend beyond its flat caps.",
+          "end": [
+            0.0,
+            0.0,
+            -0.125
+          ],
+          "margin": 0.01,
+          "radius": 0.023000000044703484,
+          "recommended_radius_with_margin": 0.033000000044703486,
+          "source_prim_path": "/g1_29dof_rev_1_0/right_knee_link/collisions/mesh_0/cylinder",
+          "start": [
+            0.0,
+            0.0,
+            -0.2750000059604645
+          ]
+        },
+        {
+          "approximation": "Capsule contains the finite source cylinder; rounded ends extend beyond its flat caps.",
+          "end": [
+            0.0649833056084955,
+            0.0,
+            -0.030499573618450848
+          ],
+          "margin": 0.01,
+          "radius": 0.009999999776482582,
+          "recommended_radius_with_margin": 0.019999999776482584,
+          "source_prim_path": "/g1_29dof_rev_1_0/right_knee_link/collisions/mesh_1/cylinder",
+          "start": [
+            0.04501669379545806,
+            0.0,
+            -0.229500416844806
+          ]
+        }
+      ],
+      "colliders": [
+        {
+          "authoring_layer": "isaaclab_nav_task/navigation/assets/data/Robots/g1_29dof_rev_1_0/configuration/g1_29dof_rev_1_0_base.usd",
+          "body_prim_path": "/g1_29dof_rev_1_0/right_knee_link",
+          "bounds_max": [
+            0.023000000044703484,
+            0.023000000044703484,
+            -0.125
+          ],
+          "bounds_min": [
+            -0.023000000044703484,
+            -0.023000000044703484,
+            -0.2750000059604645
+          ],
+          "center": [
+            0.0,
+            0.0,
+            -0.20000000298023224
+          ],
+          "collision_enabled": true,
+          "cylinder_axis": "Z",
+          "cylinder_axis_end": [
+            0.0,
+            0.0,
+            -0.125
+          ],
+          "cylinder_axis_start": [
+            0.0,
+            0.0,
+            -0.2750000059604645
+          ],
+          "cylinder_height": 0.15000000596046448,
+          "cylinder_radius": 0.023000000044703484,
+          "local_to_body_matrix_rows": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -0.20000000298023224,
+              1.0
+            ]
+          ],
+          "prim_path": "/g1_29dof_rev_1_0/right_knee_link/collisions/mesh_0/cylinder",
+          "type": "Cylinder"
+        },
+        {
+          "authoring_layer": "isaaclab_nav_task/navigation/assets/data/Robots/g1_29dof_rev_1_0/configuration/g1_29dof_rev_1_0_base.usd",
+          "body_prim_path": "/g1_29dof_rev_1_0/right_knee_link",
+          "bounds_max": [
+            0.0749333473991453,
+            0.009999999776482582,
+            -0.02950124306498969
+          ],
+          "bounds_min": [
+            0.035066652004808255,
+            -0.009999999776482582,
+            -0.23049874739826715
+          ],
+          "center": [
+            0.054999999701976776,
+            0.0,
+            -0.12999999523162842
+          ],
+          "collision_enabled": true,
+          "cylinder_axis": "Z",
+          "cylinder_axis_end": [
+            0.0649833056084955,
+            0.0,
+            -0.030499573618450848
+          ],
+          "cylinder_axis_start": [
+            0.04501669379545806,
+            0.0,
+            -0.229500416844806
+          ],
+          "cylinder_height": 0.20000000298023224,
+          "cylinder_radius": 0.009999999776482582,
+          "local_to_body_matrix_rows": [
+            [
+              0.9950042013050577,
+              0.0,
+              -0.09983305757755868,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.09983305757755868,
+              0.0,
+              0.9950042013050577,
+              0.0
+            ],
+            [
+              0.054999999701976776,
+              0.0,
+              -0.12999999523162842,
+              1.0
+            ]
+          ],
+          "prim_path": "/g1_29dof_rev_1_0/right_knee_link/collisions/mesh_1/cylinder",
+          "type": "Cylinder"
+        }
+      ]
+    },
+    "torso_link": {
+      "bbox_circumscribed_sphere": {
+        "center": [
+          0.008492160588502884,
+          6.370246410369873e-07,
+          0.23883194895461202
+        ],
+        "radius": 0.28039781824335863
+      },
+      "bounds_center": [
+        0.008492160588502884,
+        6.370246410369873e-07,
+        0.23883194895461202
+      ],
+      "bounds_half_extents": [
+        0.07513492181897163,
+        0.10771375522017479,
+        0.24774064449593425
+      ],
+      "bounds_max": [
+        0.08362708240747452,
+        0.10771439224481583,
+        0.48657259345054626
+      ],
+      "bounds_min": [
+        -0.06664276123046875,
+        -0.10771311819553375,
+        -0.008908695541322231
+      ],
+      "capsules": [],
+      "colliders": [
+        {
+          "authoring_layer": "isaaclab_nav_task/navigation/assets/data/Robots/g1_29dof_rev_1_0/configuration/g1_29dof_rev_1_0_base.usd",
+          "body_prim_path": "/g1_29dof_rev_1_0/torso_link",
+          "bounds_max": [
+            0.08362708240747452,
+            0.10771439224481583,
+            0.31161943078041077
+          ],
+          "bounds_min": [
+            -0.06664276123046875,
+            -0.10771311819553375,
+            -0.008908695541322231
+          ],
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "collision_enabled": true,
+          "local_to_body_matrix_rows": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "physics_approximation": "convexHull",
+          "prim_path": "/g1_29dof_rev_1_0/torso_link/collisions/torso_link_rev_1_0/mesh",
+          "source_point_count": 154230,
+          "type": "Mesh"
+        },
+        {
+          "authoring_layer": "isaaclab_nav_task/navigation/assets/data/Robots/g1_29dof_rev_1_0/configuration/g1_29dof_rev_1_0_base.usd",
+          "body_prim_path": "/g1_29dof_rev_1_0/torso_link",
+          "bounds_max": [
+            0.07794752670451999,
+            0.07781664282083511,
+            0.48657259345054626
+          ],
+          "bounds_min": [
+            -0.06239271955564618,
+            -0.07777460664510727,
+            0.2807958722114563
+          ],
+          "center": [
+            0.003963499795645475,
+            0.0,
+            -0.04399999976158142
+          ],
+          "collision_enabled": true,
+          "local_to_body_matrix_rows": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.003963499795645475,
+              0.0,
+              -0.04399999976158142,
+              1.0
+            ]
+          ],
+          "physics_approximation": "convexHull",
+          "prim_path": "/g1_29dof_rev_1_0/torso_link/collisions/head_link/mesh",
+          "source_point_count": 55962,
+          "type": "Mesh"
+        }
+      ]
+    }
+  },
+  "extraction": "Read-only pxr Usd.PrimRange with TraverseInstanceProxies; enabled UsdPhysics.CollisionAPI only; collider transforms composed into closest RigidBodyAPI ancestor.",
+  "frame": "Rigid body link-local origin, not centre of mass. Transform points with body_pos_w + quat_apply(body_quat_w, local_point).",
+  "meters_per_unit": 1.0,
+  "notes": [
+    "Box/sphere bounds are analytic; mesh bounds include all local vertices and their authored transforms; rotated cylinder bounds are analytic.",
+    "Aggregated local AABBs become conservative OBBs after applying the live body quaternion.",
+    "capsules contain the actual knee cylinders; radius is the source radius, while recommended_radius_with_margin adds an explicitly candidate 0.01m margin.",
+    "Bounding boxes and circumscribed spheres are geometric approximations, not exact physical-contact-pair ground truth.",
+    "No visual-only geometry, COM offsets, contact/rest skin, robot scale randomisation, or runtime articulation pose is baked into these local shapes.",
+    "torso_link aggregate includes its torso and head collision meshes; per-collider bounds are retained."
+  ],
+  "quaternion_order": "wxyz",
+  "schema_version": 1,
+  "source": {
+    "layers": [
+      {
+        "path": "isaaclab_nav_task/navigation/assets/data/Robots/g1_29dof_rev_1_0/configuration/g1_29dof_rev_1_0_base.usd",
+        "sha256": "d9768c942783ae0932f0c3db3558d5283b9a93ba0e561d15d8984f548aa2a65d"
+      },
+      {
+        "path": "isaaclab_nav_task/navigation/assets/data/Robots/g1_29dof_rev_1_0/configuration/g1_29dof_rev_1_0_physics.usd",
+        "sha256": "cde4ff0378183e4e2063df1fdcad4060df8247eaf1da777f45e2adea0b6dde22"
+      },
+      {
+        "path": "isaaclab_nav_task/navigation/assets/data/Robots/g1_29dof_rev_1_0/configuration/g1_29dof_rev_1_0_sensor.usd",
+        "sha256": "5115364b53bffbb37007af0fd1038336679b66abdae134bc87d0fca9829f9b60"
+      },
+      {
+        "path": "isaaclab_nav_task/navigation/assets/data/Robots/g1_29dof_rev_1_0/g1_29dof_rev_1_0.usd",
+        "sha256": "cfed730bb043c42708260f25bf3bdf49ac80deed5d5a49384721b8e01059a96e"
+      }
+    ],
+    "sha256": "cfed730bb043c42708260f25bf3bdf49ac80deed5d5a49384721b8e01059a96e",
+    "usd_path": "isaaclab_nav_task/navigation/assets/data/Robots/g1_29dof_rev_1_0/g1_29dof_rev_1_0.usd"
+  },
+  "units": "m"
+}

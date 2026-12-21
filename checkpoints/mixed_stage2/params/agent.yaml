@@ -1,0 +1,80 @@
+seed: 60
+device: cuda:0
+num_steps_per_env: 16
+max_iterations: 10000
+empirical_normalization: null
+obs_groups:
+  policy:
+  - policy
+  critic:
+  - critic
+clip_actions: null
+save_interval: 100
+experiment_name: g1_navigation_ppo
+run_name: spread4e_mixed_stage2_guard_recovery_scratch
+logger: tensorboard
+neptune_project: isaaclab
+wandb_project: isaaclab_nav_g1
+resume: false
+load_run: .*
+load_checkpoint: model_.*.pt
+class_name: OnPolicyRunner
+policy:
+  class_name: ActorCriticSRU
+  init_noise_std: 1.0
+  noise_std_type: log
+  state_dependent_std: false
+  actor_obs_normalization: false
+  critic_obs_normalization: false
+  actor_hidden_dims:
+  - 512
+  - 256
+  - 128
+  critic_hidden_dims:
+  - 512
+  - 256
+  - 128
+  activation: elu
+  rnn_type: lstm_sru
+  rnn_hidden_dim: 512
+  rnn_num_layers: 1
+  dropout: 0.2
+  num_cameras: 2
+  image_input_dims: !!python/tuple
+  - 64
+  - 5
+  - 8
+  height_input_dims: !!python/tuple
+  - 64
+  - 7
+  - 7
+  bev_raw_dims: null
+  bev_feat_channels: 64
+  height_in_actor: false
+  time_embed_dim: 8
+  random_hidden_state_reset: false
+  action_noise_min_std: 0.05
+  action_noise_max_std: 0.6
+  arm_state_dim: 40
+  arm_embed_dim: 64
+algorithm:
+  class_name: PPO
+  num_learning_epochs: 5
+  num_mini_batches: 4
+  learning_rate: 0.001
+  schedule: adaptive
+  gamma: 0.995
+  lam: 0.95
+  entropy_coef: 0.0
+  desired_kl: 0.01
+  max_grad_norm: 1.0
+  value_loss_coef: 0.01
+  use_clipped_value_loss: true
+  clip_param: 0.2
+  normalize_advantage_per_mini_batch: true
+  rnd_cfg: null
+  symmetry_cfg: null
+  value_clip_param: 0.2
+  max_learning_rate: 0.001
+  min_learning_rate: 1.0e-05
+reward_shifting_value: 0.05

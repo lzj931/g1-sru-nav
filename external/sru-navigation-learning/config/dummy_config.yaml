@@ -1,0 +1,67 @@
+# Minimal RSL-RL 3.1 runner configuration.
+#
+# Isaac Lab config classes normally produce this dictionary with ``to_dict()``.
+# The runner fields are top-level; observations use TensorDict group mappings.
+
+class_name: OnPolicyRunner
+seed: 1
+device: cuda:0
+
+num_steps_per_env: 24
+max_iterations: 1500
+save_interval: 50
+
+obs_groups:
+  policy: [policy]
+  critic: [critic]
+clip_actions: null
+
+# Kept null because normalization now belongs to the policy configuration.
+empirical_normalization: null
+reward_shifting_value: 0.0
+
+experiment_name: navigation_experiment
+run_name: ""
+logger: tensorboard  # tensorboard, neptune, or wandb
+neptune_project: sru_navigation
+wandb_project: sru_navigation
+
+resume: false
+load_run: ".*"
+load_checkpoint: "model_.*.pt"
+
+policy:
+  class_name: ActorCritic
+  init_noise_std: 1.0
+  noise_std_type: log
+  state_dependent_std: false
+  actor_obs_normalization: false
+  critic_obs_normalization: false
+  actor_hidden_dims: [128, 128, 128]
+  critic_hidden_dims: [128, 128, 128]
+  activation: elu
+
+  # Recurrent policies additionally accept:
+  # class_name: ActorCriticRecurrent
+  # rnn_type: lstm
+  # rnn_hidden_dim: 512
+  # rnn_num_layers: 1
+
+algorithm:
+  class_name: PPO
+  value_loss_coef: 1.0
+  use_clipped_value_loss: true
+  clip_param: 0.2
+  value_clip_param: 0.2
+  entropy_coef: 0.01
+  num_learning_epochs: 5
+  num_mini_batches: 4
+  learning_rate: 0.001
+  schedule: adaptive  # adaptive or fixed
+  gamma: 0.99
+  lam: 0.95
+  desired_kl: 0.01
+  max_grad_norm: 1.0
+  normalize_advantage_per_mini_batch: false
+  rnd_cfg: null
+  symmetry_cfg: null

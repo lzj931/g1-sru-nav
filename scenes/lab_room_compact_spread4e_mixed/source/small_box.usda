@@ -1,0 +1,46 @@
+#usda 1.0
+(
+    defaultPrim = "Box"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Box"
+{
+    def Cube "Left" (
+        prepend apiSchemas = ["PhysicsCollisionAPI"]
+    )
+    {
+        bool physics:collisionEnabled = 1
+        color3f[] primvars:displayColor = [(0.91, 0.6, 0.24)]
+        double size = 1
+        float3 xformOp:scale = (0.1806, 0.34, 0.3)
+        double3 xformOp:translate = (-0.1197, 0, 0.15)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "Tape" (
+        prepend apiSchemas = ["PhysicsCollisionAPI"]
+    )
+    {
+        bool physics:collisionEnabled = 1
+        color3f[] primvars:displayColor = [(0.98, 0.82, 0.51)]
+        double size = 1
+        float3 xformOp:scale = (0.0588, 0.34, 0.3)
+        double3 xformOp:translate = (0, 0, 0.15)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "Right" (
+        prepend apiSchemas = ["PhysicsCollisionAPI"]
+    )
+    {
+        bool physics:collisionEnabled = 1
+        color3f[] primvars:displayColor = [(0.91, 0.6, 0.24)]
+        double size = 1
+        float3 xformOp:scale = (0.1806, 0.34, 0.3)
+        double3 xformOp:translate = (0.1197, 0, 0.15)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+}
+

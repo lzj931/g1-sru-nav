@@ -1,0 +1,125 @@
+{
+  "room_size_m": [
+    14.0,
+    9.0
+  ],
+  "table_count": 2,
+  "chair_count": 4,
+  "geometry_count": 54,
+  "furniture_primitives": 34,
+  "forced_bypass_primitives": 44,
+  "original_scene_unchanged": true,
+  "original_nonroom_geometry_translation_only": [
+    "/Room/stair_platform_ramp/Step_20cm",
+    "/Room/stair_platform_ramp/TopPlatform_40cm",
+    "/Room/stair_platform_ramp/Ramp_120cm_slope",
+    "/Room/staircase/Staircase/L1",
+    "/Room/staircase/Staircase/L2",
+    "/Room/staircase/Staircase/L3",
+    "/Room/staircase/Staircase/R3",
+    "/Room/staircase/Staircase/R2",
+    "/Room/staircase/Staircase/R1",
+    "/Room/staircase/Staircase/platformtop",
+    "/Room/cube1/Cube1",
+    "/Room/cube2/Cube1",
+    "/Room/cube1_01/Cube1",
+    "/Room/cube2_01/Cube1",
+    "/Room/cube2_02/Cube1"
+  ],
+  "layout_translations": {
+    "/Room/cube1": [
+      -1.5785810470581056,
+      1.716190528869629,
+      0.0
+    ],
+    "/Room/cube1_01": [
+      0.9117956161499023,
+      0.04293881058692933,
+      0.0
+    ],
+    "/Room/cube2": [
+      -0.9060968399047852,
+      1.0437078475952148,
+      0.0
+    ],
+    "/Room/cube2_01": [
+      0.2018838882446289,
+      -1.3127260208129883,
+      0.0
+    ],
+    "/Room/cube2_02": [
+      -1.0418228149414064,
+      -1.2766839981079103,
+      0.0
+    ],
+    "/Room/stair_platform_ramp": [
+      1.750523569146118,
+      -0.6537617683410645,
+      0.0
+    ],
+    "/Room/staircase": [
+      -3.036826324462891,
+      0.7882108116149902,
+      0.0
+    ]
+  },
+  "passages": [
+    {
+      "id": "low_stair_table",
+      "between": [
+        "/Room/Furniture/table_01",
+        "/Room/stair_platform_ramp"
+      ],
+      "opening_m": 0.9806426465511323,
+      "centreline_xy": [
+        [
+          -3.3500000119209288,
+          -0.20967867076396945
+        ],
+        [
+          -1.2499999880790709,
+          -0.20967867076396945
+        ]
+      ]
+    },
+    {
+      "id": "main_stair_table",
+      "between": [
+        "/Room/staircase",
+        "/Room/Furniture/table_02"
+      ],
+      "opening_m": 0.9823162293434143,
+      "centreline_xy": [
+        [
+          3.8499999940395355,
+          0.6588418972492218
+        ],
+        [
+          5.1500000059604645,
+          0.6588418972492218
+        ]
+      ]
+    },
+    {
+      "id": "table_chair",
+      "between": [
+        "/Room/Furniture/chair_04",
+        "/Room/Furniture/table_02"
+      ],
+      "opening_m": 1.0499999940395357,
+      "centreline_xy": [
+        [
+          3.5749999970197677,
+          1.9
+        ],
+        [
+          3.5749999970197677,
+          2.799999988079071
+        ]
+      ]
+    }
+  ],
+  "all_furniture_footprints_nonwalkable": true,
+  "simulator_started": false,
+  "training_started": false
+}

@@ -1,0 +1,194 @@
+{
+  "format_version": 1,
+  "policy_name": "g1_dd_gait_34500",
+  "format": "torchscript",
+  "source": {
+    "checkpoint": "model_34500.pt",
+    "checkpoint_sha256": "f4bd72a482b9fd4cf639586f2c8b6b66075dfd4e85c489c108dfb0c904ad5473",
+    "iteration": 34500,
+    "training_git_diff": "h2_lab.diff",
+    "training_git_diff_sha256": "9778c28a21268448ba2ed99c139077191e959e48a0922ddd06cc8ff12666f0cb",
+    "reference_onnx": "policy.onnx",
+    "reference_onnx_sha256": "c164708b6e5c9f683519025ea2b39378298f2ef1fa52f8ce05003605b38e6840",
+    "agent_config_sha256": "11f7a05f40d1b1062daa38342fd3b66448ffd380c7668d82377edee6aaeb7e9d",
+    "env_config_sha256": "7f421d46865e72b2b33b7ba754a658b323a1d5e9e488712efcfbb8750c29a047",
+    "embedded_source_configs": [
+      "source_agent.yaml",
+      "source_env.yaml"
+    ],
+    "exporter_sha256": "af9fd7af2f2757a664072a1f9261668cac416756aac405d29701e9be711c38a7"
+  },
+  "contract": {
+    "input_name": "obs_history",
+    "input_shape": [
+      "batch",
+      980
+    ],
+    "dtype": "float32",
+    "history_length": 10,
+    "frame_width": 98,
+    "history_order": "oldest_to_newest",
+    "history_reset": "first post-reset observation repeated across all 10 frames",
+    "frame_terms": [
+      {
+        "name": "base_ang_vel_b",
+        "slice": [
+          0,
+          3
+        ]
+      },
+      {
+        "name": "projected_gravity_b",
+        "slice": [
+          3,
+          6
+        ]
+      },
+      {
+        "name": "velocity_commands_vx_vy_wz",
+        "slice": [
+          6,
+          9
+        ]
+      },
+      {
+        "name": "joint_pos_minus_default",
+        "slice": [
+          9,
+          38
+        ]
+      },
+      {
+        "name": "joint_vel_minus_default",
+        "slice": [
+          38,
+          67
+        ]
+      },
+      {
+        "name": "previous_raw_policy_action_before_clip",
+        "slice": [
+          67,
+          96
+        ]
+      },
+      {
+        "name": "sin_2pi_gait_phase",
+        "slice": [
+          96,
+          97
+        ]
+      },
+      {
+        "name": "cos_2pi_gait_phase",
+        "slice": [
+          97,
+          98
+        ]
+      }
+    ],
+    "current_frame": "last 98 values",
+    "observation_scales": "all 1.0",
+    "observation_clip": [
+      -100.0,
+      100.0
+    ],
+    "empirical_normalization": false,
+    "output_name": "actions",
+    "output_shape": [
+      "batch",
+      29
+    ],
+    "output_semantics": "raw joint-position actions, caller clips before applying",
+    "applied_action_clip": [
+      -100.0,
+      100.0
+    ],
+    "joint_target_scale": 0.25,
+    "source_action_delay_enabled": false,
+    "joint_target": "default_joint_pos + 0.25 * clip(raw_action, -100, 100)",
+    "joint_order": [
+      "left_hip_pitch_joint",
+      "right_hip_pitch_joint",
+      "waist_yaw_joint",
+      "left_hip_roll_joint",
+      "right_hip_roll_joint",
+      "waist_roll_joint",
+      "left_hip_yaw_joint",
+      "right_hip_yaw_joint",
+      "waist_pitch_joint",
+      "left_knee_joint",
+      "right_knee_joint",
+      "left_shoulder_pitch_joint",
+      "right_shoulder_pitch_joint",
+      "left_ankle_pitch_joint",
+      "right_ankle_pitch_joint",
+      "left_shoulder_roll_joint",
+      "right_shoulder_roll_joint",
+      "left_ankle_roll_joint",
+      "right_ankle_roll_joint",
+      "left_shoulder_yaw_joint",
+      "right_shoulder_yaw_joint",
+      "left_elbow_joint",
+      "right_elbow_joint",
+      "left_wrist_roll_joint",
+      "right_wrist_roll_joint",
+      "left_wrist_pitch_joint",
+      "right_wrist_pitch_joint",
+      "left_wrist_yaw_joint",
+      "right_wrist_yaw_joint"
+    ],
+    "joint_default_positions": [
+      -0.1,
+      -0.1,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.3,
+      0.3,
+      0.35,
+      0.35,
+      -0.2,
+      -0.2,
+      0.18,
+      -0.18,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.87,
+      0.87,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "physics_dt_s": 0.005,
+    "policy_decimation": 4,
+    "policy_period_s": 0.02,
+    "gait_cycle_s": 1.0,
+    "stand_command_norm_threshold": 0.1,
+    "stand_phase": 0.0,
+    "reset_gait_start_choices": [
+      0.0,
+      0.5
+    ],
+    "latent": "deterministic cv_vel[3] + cv_mu[16]",
+    "requires_vision": false,
+    "mutable_state": false,
+    "eval_mode": true,
+    "requires_grad": false
+  },
+  "parameter_verification": {
+    "initializer_count": 18,
+    "parameter_count": 363820,
+    "all_parameters_bitwise_equal_to_onnx": true
+  },
+  "export_sha256": "10f62b2fe397569be7ccdada0e3dd5760328bbdf608cf97cb6062c6a9ad8c979"
+}

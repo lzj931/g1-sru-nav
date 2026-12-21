@@ -1,0 +1,6560 @@
+{
+  "schema_version": 1,
+  "source": "scenes/lab_room_compact_spread4e/source/room_furnished.usda",
+  "source_sha256": "c0af798959ea921ab25db37f0f1a309dae1d3c08c13a0ab0982c41a3f7c4db80",
+  "dependencies": [
+    {
+      "path": "scenes/lab_room_compact_spread4e/source/cube1.usd",
+      "sha256": "f84e47ed8049c2fda611500db10fb1162c6589bf49d3b3df3fc3870ece326a50"
+    },
+    {
+      "path": "scenes/lab_room_compact_spread4e/source/cube2.usd",
+      "sha256": "543cbf3830094912436328bb3a3d6fdf8ace93fad7013d6b6c57389ced51c339"
+    },
+    {
+      "path": "scenes/lab_room_compact_spread4e/source/four_wheel.usd",
+      "sha256": "93d24d107289bbc58c04a09b83353ca36f995700d0a547b492a1436b81411478"
+    },
+    {
+      "path": "scenes/lab_room_compact_spread4e/source/gate.usd",
+      "sha256": "d5d47fc9c91aa9851fa9e71a90b47e890e1843b520e3a51271cf3b3349e2be3a"
+    },
+    {
+      "path": "scenes/lab_room_compact_spread4e/source/room.usd",
+      "sha256": "ece22d76a92ee862c841ff42aaec73c2a590aa3bd1091c18aac348ac53bfb981"
+    },
+    {
+      "path": "scenes/lab_room_compact_spread4e/source/room_avoidance.usda",
+      "sha256": "347bb405c37782fe0a8e38bca47cebdb1ee01f2ce446e42998e0dc558127e788"
+    },
+    {
+      "path": "scenes/lab_room_compact_spread4e/source/room_furnished.usda",
+      "sha256": "c0af798959ea921ab25db37f0f1a309dae1d3c08c13a0ab0982c41a3f7c4db80"
+    },
+    {
+      "path": "scenes/lab_room_compact_spread4e/source/stair_platform_ramp.usd",
+      "sha256": "0d8a24528d3213f836a9a171239c3edfc8694b8a57a73d5805a9cd67711caa9b"
+    },
+    {
+      "path": "scenes/lab_room_compact_spread4e/source/staircase.usd",
+      "sha256": "bae52e87b10674a4a20b9948d871e34d736bd624c5ab7ff3342699ecedeb55a3"
+    }
+  ],
+  "unresolved_assets": [],
+  "meters_per_unit": 1.0,
+  "source_up_axis": "Z",
+  "output_up_axis": "Z",
+  "output_units": "meters",
+  "vertices": 1402,
+  "triangles": 2100,
+  "geometry_count": 176,
+  "geometry": [
+    {
+      "prim": "/Room/Floor",
+      "source_type": "Cube",
+      "role": "floor",
+      "min_m": [
+        -14.0,
+        -9.0,
+        -0.20000000149011612
+      ],
+      "max_m": [
+        14.0,
+        9.0,
+        1.4901161138336505e-09
+      ],
+      "vertex_start": 0,
+      "vertex_count": 8,
+      "face_start": 0,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.6600000262260437,
+        0.7300000190734863,
+        0.7900000214576721
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0
+    },
+    {
+      "prim": "/Room/Wall_Back",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -14.0,
+        8.899999999254941,
+        0.0
+      ],
+      "max_m": [
+        14.0,
+        9.000000000745057,
+        3.0
+      ],
+      "vertex_start": 8,
+      "vertex_count": 8,
+      "face_start": 12,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.8799999952316284,
+        0.8799999952316284,
+        0.8899999856948853
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0
+    },
+    {
+      "prim": "/Room/Wall_Left",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -14.000000000745057,
+        -8.899999618530273,
+        0.0
+      ],
+      "max_m": [
+        -13.899999999254941,
+        8.899999618530273,
+        3.0
+      ],
+      "vertex_start": 16,
+      "vertex_count": 8,
+      "face_start": 24,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.8799999952316284,
+        0.8799999952316284,
+        0.8899999856948853
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0
+    },
+    {
+      "prim": "/Room/Wall_Right",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        13.899999999254941,
+        -8.899999618530273,
+        0.0
+      ],
+      "max_m": [
+        14.000000000745057,
+        8.899999618530273,
+        3.0
+      ],
+      "vertex_start": 24,
+      "vertex_count": 8,
+      "face_start": 36,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.8799999952316284,
+        0.8799999952316284,
+        0.8899999856948853
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0
+    },
+    {
+      "prim": "/Room/Wall_Front",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -14.0,
+        -9.000000000745057,
+        0.0
+      ],
+      "max_m": [
+        14.0,
+        -8.899999999254941,
+        3.0
+      ],
+      "vertex_start": 32,
+      "vertex_count": 8,
+      "face_start": 48,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.8799999952316284,
+        0.8799999952316284,
+        0.8899999856948853
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0
+    },
+    {
+      "prim": "/Room/stair_platform_ramp/Step_20cm",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -6.417256127572327,
+        1.2612853050231934,
+        -3.9279623820220877e-07
+      ],
+      "max_m": [
+        -6.017256127572327,
+        2.6612853050231933,
+        0.1999996072037618
+      ],
+      "vertex_start": 40,
+      "vertex_count": 8,
+      "face_start": 60,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.6499999761581421,
+        0.699999988079071,
+        0.7599999904632568
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/stair_platform_ramp/TopPlatform_40cm",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -6.017256127572327,
+        1.2612853050231934,
+        -3.9279623820220877e-07
+      ],
+      "max_m": [
+        -5.217256127572326,
+        2.6612853050231933,
+        0.3999996072037618
+      ],
+      "vertex_start": 48,
+      "vertex_count": 8,
+      "face_start": 72,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.5299999713897705,
+        0.6700000166893005,
+        0.8199999928474426
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/stair_platform_ramp/Ramp_120cm_slope",
+      "source_type": "Mesh",
+      "role": "obstacle",
+      "min_m": [
+        -5.21725612603591,
+        1.2612853169441223,
+        -3.9279623820220877e-07
+      ],
+      "max_m": [
+        -4.085885287304382,
+        2.6612852931022646,
+        0.3999996131642263
+      ],
+      "vertex_start": 56,
+      "vertex_count": 6,
+      "face_start": 84,
+      "face_count": 8,
+      "transition_axis": 0,
+      "display_color": [
+        0.7699999809265137,
+        0.6700000166893005,
+        0.5299999713897705
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 5,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/staircase/Staircase/L1",
+      "source_type": "Mesh",
+      "role": "obstacle",
+      "min_m": [
+        8.410478973388672,
+        -3.71463243484497,
+        -3.9279623820220877e-07
+      ],
+      "max_m": [
+        9.81047897338867,
+        -3.4146324348449704,
+        0.1499996072037618
+      ],
+      "vertex_start": 62,
+      "vertex_count": 8,
+      "face_start": 92,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/staircase/Staircase/L2",
+      "source_type": "Mesh",
+      "role": "obstacle",
+      "min_m": [
+        8.410478973388672,
+        -3.5592770550491992,
+        -3.9279623822996435e-07
+      ],
+      "max_m": [
+        9.81047897338867,
+        -3.2592770550491994,
+        0.29999960720376173
+      ],
+      "vertex_start": 70,
+      "vertex_count": 8,
+      "face_start": 104,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/staircase/Staircase/L3",
+      "source_type": "Mesh",
+      "role": "obstacle",
+      "min_m": [
+        8.410478973388672,
+        -3.4146324348449704,
+        -3.9279623820220877e-07
+      ],
+      "max_m": [
+        9.81047897338867,
+        -3.1146324348449705,
+        0.4499996072037618
+      ],
+      "vertex_start": 78,
+      "vertex_count": 8,
+      "face_start": 116,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/staircase/Staircase/R3",
+      "source_type": "Mesh",
+      "role": "obstacle",
+      "min_m": [
+        8.410478973388672,
+        -1.9146324348449704,
+        -3.9279623820220877e-07
+      ],
+      "max_m": [
+        9.81047897338867,
+        -1.6146324348449705,
+        0.4499996072037618
+      ],
+      "vertex_start": 86,
+      "vertex_count": 8,
+      "face_start": 128,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/staircase/Staircase/R2",
+      "source_type": "Mesh",
+      "role": "obstacle",
+      "min_m": [
+        8.410478973388672,
+        -1.6146324348449703,
+        -3.9279623820220877e-07
+      ],
+      "max_m": [
+        9.81047897338867,
+        -1.3146324348449705,
+        0.2999996072037618
+      ],
+      "vertex_start": 94,
+      "vertex_count": 8,
+      "face_start": 140,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/staircase/Staircase/R1",
+      "source_type": "Mesh",
+      "role": "obstacle",
+      "min_m": [
+        8.410478973388672,
+        -1.3146324348449703,
+        -3.9279623820220877e-07
+      ],
+      "max_m": [
+        9.81047897338867,
+        -1.0146324348449705,
+        0.1499996072037618
+      ],
+      "vertex_start": 102,
+      "vertex_count": 8,
+      "face_start": 152,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/staircase/Staircase/platformtop",
+      "source_type": "Mesh",
+      "role": "obstacle",
+      "min_m": [
+        8.410478973388672,
+        -3.1146324348449705,
+        -3.9279623820220877e-07
+      ],
+      "max_m": [
+        9.81047897338867,
+        -1.9146324348449704,
+        0.5999996072037618
+      ],
+      "vertex_start": 110,
+      "vertex_count": 8,
+      "face_start": 164,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/cube1/Cube1",
+      "source_type": "Mesh",
+      "role": "obstacle",
+      "min_m": [
+        4.585743141174316,
+        -5.298571586608887,
+        5.46756552921579e-07
+      ],
+      "max_m": [
+        4.885743141174316,
+        -4.998571586608886,
+        1.000000546756553
+      ],
+      "vertex_start": 118,
+      "vertex_count": 8,
+      "face_start": 176,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "original_collision_api": false,
+      "original_collision_enabled": false,
+      "static_collision": true,
+      "collision_added_or_enabled": true,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0
+    },
+    {
+      "prim": "/Room/cube2/Cube1",
+      "source_type": "Mesh",
+      "role": "obstacle",
+      "min_m": [
+        2.5682905197143553,
+        -3.3311235427856447,
+        -4.06917763484671e-07
+      ],
+      "max_m": [
+        2.868290519714355,
+        -2.9311235427856444,
+        0.9999995930822365
+      ],
+      "vertex_start": 126,
+      "vertex_count": 8,
+      "face_start": 188,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "original_collision_api": false,
+      "original_collision_enabled": false,
+      "static_collision": true,
+      "collision_added_or_enabled": true,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0
+    },
+    {
+      "prim": "/Room/cube1_01/Cube1",
+      "source_type": "Mesh",
+      "role": "obstacle",
+      "min_m": [
+        -1.485386848449707,
+        -0.27881643176078796,
+        -4.06917763484671e-07
+      ],
+      "max_m": [
+        -1.1853868484497072,
+        0.021183568239212025,
+        0.9999995930822365
+      ],
+      "vertex_start": 134,
+      "vertex_count": 8,
+      "face_start": 200,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "original_collision_api": false,
+      "original_collision_enabled": false,
+      "static_collision": true,
+      "collision_added_or_enabled": true,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0
+    },
+    {
+      "prim": "/Room/cube2_01/Cube1",
+      "source_type": "Mesh",
+      "role": "obstacle",
+      "min_m": [
+        -0.7556516647338867,
+        3.7381780624389647,
+        -4.06917763484671e-07
+      ],
+      "max_m": [
+        -0.45565166473388663,
+        4.138178062438965,
+        0.9999995930822365
+      ],
+      "vertex_start": 142,
+      "vertex_count": 8,
+      "face_start": 212,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "original_collision_api": false,
+      "original_collision_enabled": false,
+      "static_collision": true,
+      "collision_added_or_enabled": true,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0
+    },
+    {
+      "prim": "/Room/cube2_02/Cube1",
+      "source_type": "Mesh",
+      "role": "obstacle",
+      "min_m": [
+        2.9754684448242186,
+        3.63005199432373,
+        -4.06917763484671e-07
+      ],
+      "max_m": [
+        3.2754684448242184,
+        4.03005199432373,
+        0.9999995930822365
+      ],
+      "vertex_start": 150,
+      "vertex_count": 8,
+      "face_start": 224,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "original_collision_api": false,
+      "original_collision_enabled": false,
+      "static_collision": true,
+      "collision_added_or_enabled": true,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0
+    },
+    {
+      "prim": "/Room/Furniture/table_01/Top",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -5.400000011920929,
+        -2.6000000059604647,
+        0.729999999627471
+      ],
+      "max_m": [
+        -3.7999999880790707,
+        -1.7999999940395357,
+        0.780000000372529
+      ],
+      "vertex_start": 158,
+      "vertex_count": 8,
+      "face_start": 236,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.550000011920929,
+        0.36000001430511475,
+        0.1899999976158142
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_01/Leg_1",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -5.357499998807906,
+        -2.5574999988079075,
+        -9.536743172944284e-09
+      ],
+      "max_m": [
+        -5.292500001192092,
+        -2.4925000011920933,
+        0.7300000095367432
+      ],
+      "vertex_start": 166,
+      "vertex_count": 8,
+      "face_start": 248,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_01/Leg_2",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -5.357499998807906,
+        -1.9074999988079073,
+        -9.536743172944284e-09
+      ],
+      "max_m": [
+        -5.292500001192092,
+        -1.8425000011920931,
+        0.7300000095367432
+      ],
+      "vertex_start": 174,
+      "vertex_count": 8,
+      "face_start": 260,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_01/Leg_3",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -3.9074999988079067,
+        -2.5574999988079075,
+        -9.536743172944284e-09
+      ],
+      "max_m": [
+        -3.8425000011920925,
+        -2.4925000011920933,
+        0.7300000095367432
+      ],
+      "vertex_start": 182,
+      "vertex_count": 8,
+      "face_start": 272,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_01/Leg_4",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -3.9074999988079067,
+        -1.9074999988079073,
+        -9.536743172944284e-09
+      ],
+      "max_m": [
+        -3.8425000011920925,
+        -1.8425000011920931,
+        0.7300000095367432
+      ],
+      "vertex_start": 190,
+      "vertex_count": 8,
+      "face_start": 284,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_02/Top",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        8.599999994039536,
+        3.000000011920929,
+        0.699999999627471
+      ],
+      "max_m": [
+        9.400000005960464,
+        4.399999988079071,
+        0.750000000372529
+      ],
+      "vertex_start": 198,
+      "vertex_count": 8,
+      "face_start": 296,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.550000011920929,
+        0.36000001430511475,
+        0.1899999976158142
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_02/Leg_1",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        9.292500001192092,
+        3.042500001192093,
+        5.960464455334602e-09
+      ],
+      "max_m": [
+        9.357499998807906,
+        3.1074999988079073,
+        0.6999999940395355
+      ],
+      "vertex_start": 206,
+      "vertex_count": 8,
+      "face_start": 308,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_02/Leg_2",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        8.642500001192094,
+        3.042500001192093,
+        5.960464455334602e-09
+      ],
+      "max_m": [
+        8.707499998807908,
+        3.1074999988079073,
+        0.6999999940395355
+      ],
+      "vertex_start": 214,
+      "vertex_count": 8,
+      "face_start": 320,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_02/Leg_3",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        9.292500001192092,
+        4.292500001192093,
+        5.960464455334602e-09
+      ],
+      "max_m": [
+        9.357499998807906,
+        4.357499998807907,
+        0.6999999940395355
+      ],
+      "vertex_start": 222,
+      "vertex_count": 8,
+      "face_start": 332,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_02/Leg_4",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        8.642500001192094,
+        4.292500001192093,
+        5.960464455334602e-09
+      ],
+      "max_m": [
+        8.707499998807908,
+        4.357499998807907,
+        0.6999999940395355
+      ],
+      "vertex_start": 230,
+      "vertex_count": 8,
+      "face_start": 344,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_03/Top",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -8.699999988079071,
+        5.0999999940395355,
+        0.699999999627471
+      ],
+      "max_m": [
+        -7.300000011920929,
+        5.9000000059604645,
+        0.750000000372529
+      ],
+      "vertex_start": 238,
+      "vertex_count": 8,
+      "face_start": 356,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.550000011920929,
+        0.36000001430511475,
+        0.1899999976158142
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_03/Leg_1",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -8.657499998807907,
+        5.142500001192093,
+        5.960464455334602e-09
+      ],
+      "max_m": [
+        -8.592500001192093,
+        5.207499998807907,
+        0.6999999940395355
+      ],
+      "vertex_start": 246,
+      "vertex_count": 8,
+      "face_start": 368,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_03/Leg_2",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -8.657499998807907,
+        5.792500001192093,
+        5.960464455334602e-09
+      ],
+      "max_m": [
+        -8.592500001192093,
+        5.857499998807907,
+        0.6999999940395355
+      ],
+      "vertex_start": 254,
+      "vertex_count": 8,
+      "face_start": 380,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_03/Leg_3",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -7.407499998807907,
+        5.142500001192093,
+        5.960464455334602e-09
+      ],
+      "max_m": [
+        -7.342500001192093,
+        5.207499998807907,
+        0.6999999940395355
+      ],
+      "vertex_start": 262,
+      "vertex_count": 8,
+      "face_start": 392,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_03/Leg_4",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -7.407499998807907,
+        5.792500001192093,
+        5.960464455334602e-09
+      ],
+      "max_m": [
+        -7.342500001192093,
+        5.857499998807907,
+        0.6999999940395355
+      ],
+      "vertex_start": 270,
+      "vertex_count": 8,
+      "face_start": 404,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_04/Top",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        4.5999999940395355,
+        -6.300000011920929,
+        0.729999999627471
+      ],
+      "max_m": [
+        5.4000000059604645,
+        -4.699999988079071,
+        0.780000000372529
+      ],
+      "vertex_start": 278,
+      "vertex_count": 8,
+      "face_start": 416,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.550000011920929,
+        0.36000001430511475,
+        0.1899999976158142
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_04/Leg_1",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        5.292500001192093,
+        -6.257499998807908,
+        -9.536743172944284e-09
+      ],
+      "max_m": [
+        5.357499998807907,
+        -6.192500001192093,
+        0.7300000095367432
+      ],
+      "vertex_start": 286,
+      "vertex_count": 8,
+      "face_start": 428,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_04/Leg_2",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        4.642500001192093,
+        -6.257499998807907,
+        -9.536743172944284e-09
+      ],
+      "max_m": [
+        4.707499998807907,
+        -6.1925000011920925,
+        0.7300000095367432
+      ],
+      "vertex_start": 294,
+      "vertex_count": 8,
+      "face_start": 440,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_04/Leg_3",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        5.292500001192093,
+        -4.8074999988079075,
+        -9.536743172944284e-09
+      ],
+      "max_m": [
+        5.357499998807907,
+        -4.742500001192093,
+        0.7300000095367432
+      ],
+      "vertex_start": 302,
+      "vertex_count": 8,
+      "face_start": 452,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_04/Leg_4",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        4.642500001192093,
+        -4.807499998807907,
+        -9.536743172944284e-09
+      ],
+      "max_m": [
+        4.707499998807907,
+        -4.742500001192092,
+        0.7300000095367432
+      ],
+      "vertex_start": 310,
+      "vertex_count": 8,
+      "face_start": 464,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_05/Top",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -11.699999988079071,
+        -0.9000000059604645,
+        0.699999999627471
+      ],
+      "max_m": [
+        -10.300000011920929,
+        -0.09999999403953552,
+        0.750000000372529
+      ],
+      "vertex_start": 318,
+      "vertex_count": 8,
+      "face_start": 476,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.550000011920929,
+        0.36000001430511475,
+        0.1899999976158142
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_05/Leg_1",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -11.657499998807907,
+        -0.8574999988079071,
+        5.960464455334602e-09
+      ],
+      "max_m": [
+        -11.592500001192093,
+        -0.7925000011920929,
+        0.6999999940395355
+      ],
+      "vertex_start": 326,
+      "vertex_count": 8,
+      "face_start": 488,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_05/Leg_2",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -11.657499998807907,
+        -0.2074999988079071,
+        5.960464455334602e-09
+      ],
+      "max_m": [
+        -11.592500001192093,
+        -0.14250000119209288,
+        0.6999999940395355
+      ],
+      "vertex_start": 334,
+      "vertex_count": 8,
+      "face_start": 500,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_05/Leg_3",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -10.407499998807907,
+        -0.8574999988079071,
+        5.960464455334602e-09
+      ],
+      "max_m": [
+        -10.342500001192093,
+        -0.7925000011920929,
+        0.6999999940395355
+      ],
+      "vertex_start": 342,
+      "vertex_count": 8,
+      "face_start": 512,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_05/Leg_4",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -10.407499998807907,
+        -0.2074999988079071,
+        5.960464455334602e-09
+      ],
+      "max_m": [
+        -10.342500001192093,
+        -0.14250000119209288,
+        0.6999999940395355
+      ],
+      "vertex_start": 350,
+      "vertex_count": 8,
+      "face_start": 524,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_06/Top",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        0.5999999940395353,
+        -0.19999998807907116,
+        0.699999999627471
+      ],
+      "max_m": [
+        1.4000000059604647,
+        1.199999988079071,
+        0.750000000372529
+      ],
+      "vertex_start": 358,
+      "vertex_count": 8,
+      "face_start": 536,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.550000011920929,
+        0.36000001430511475,
+        0.1899999976158142
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_06/Leg_1",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        1.2925000011920926,
+        -0.15749999880790722,
+        5.960464455334602e-09
+      ],
+      "max_m": [
+        1.3574999988079068,
+        -0.092500001192093,
+        0.6999999940395355
+      ],
+      "vertex_start": 366,
+      "vertex_count": 8,
+      "face_start": 548,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_06/Leg_2",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        0.6425000011920927,
+        -0.157499998807907,
+        5.960464455334602e-09
+      ],
+      "max_m": [
+        0.7074999988079069,
+        -0.09250000119209278,
+        0.6999999940395355
+      ],
+      "vertex_start": 374,
+      "vertex_count": 8,
+      "face_start": 560,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_06/Leg_3",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        1.292500001192093,
+        1.092500001192093,
+        5.960464455334602e-09
+      ],
+      "max_m": [
+        1.3574999988079073,
+        1.157499998807907,
+        0.6999999940395355
+      ],
+      "vertex_start": 382,
+      "vertex_count": 8,
+      "face_start": 572,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_06/Leg_4",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        0.642500001192093,
+        1.092500001192093,
+        5.960464455334602e-09
+      ],
+      "max_m": [
+        0.7074999988079073,
+        1.157499998807907,
+        0.6999999940395355
+      ],
+      "vertex_start": 390,
+      "vertex_count": 8,
+      "face_start": 584,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_07/Top",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        10.199999988079071,
+        -6.9000000059604645,
+        0.729999999627471
+      ],
+      "max_m": [
+        11.800000011920929,
+        -6.0999999940395355,
+        0.780000000372529
+      ],
+      "vertex_start": 398,
+      "vertex_count": 8,
+      "face_start": 596,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.550000011920929,
+        0.36000001430511475,
+        0.1899999976158142
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_07/Leg_1",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        10.242500001192093,
+        -6.857499998807907,
+        -9.536743172944284e-09
+      ],
+      "max_m": [
+        10.307499998807907,
+        -6.792500001192093,
+        0.7300000095367432
+      ],
+      "vertex_start": 406,
+      "vertex_count": 8,
+      "face_start": 608,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_07/Leg_2",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        10.242500001192093,
+        -6.207499998807907,
+        -9.536743172944284e-09
+      ],
+      "max_m": [
+        10.307499998807907,
+        -6.142500001192093,
+        0.7300000095367432
+      ],
+      "vertex_start": 414,
+      "vertex_count": 8,
+      "face_start": 620,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_07/Leg_3",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        11.692500001192093,
+        -6.857499998807907,
+        -9.536743172944284e-09
+      ],
+      "max_m": [
+        11.757499998807907,
+        -6.792500001192093,
+        0.7300000095367432
+      ],
+      "vertex_start": 422,
+      "vertex_count": 8,
+      "face_start": 632,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_07/Leg_4",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        11.692500001192093,
+        -6.207499998807907,
+        -9.536743172944284e-09
+      ],
+      "max_m": [
+        11.757499998807907,
+        -6.142500001192093,
+        0.7300000095367432
+      ],
+      "vertex_start": 430,
+      "vertex_count": 8,
+      "face_start": 644,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_08/Top",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -2.4000000059604645,
+        6.100000011920929,
+        0.699999999627471
+      ],
+      "max_m": [
+        -1.5999999940395353,
+        7.499999988079071,
+        0.750000000372529
+      ],
+      "vertex_start": 438,
+      "vertex_count": 8,
+      "face_start": 656,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.550000011920929,
+        0.36000001430511475,
+        0.1899999976158142
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_08/Leg_1",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -1.7074999988079074,
+        6.142500001192093,
+        5.960464455334602e-09
+      ],
+      "max_m": [
+        -1.6425000011920932,
+        6.207499998807907,
+        0.6999999940395355
+      ],
+      "vertex_start": 446,
+      "vertex_count": 8,
+      "face_start": 668,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_08/Leg_2",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -2.3574999988079073,
+        6.142500001192093,
+        5.960464455334602e-09
+      ],
+      "max_m": [
+        -2.292500001192093,
+        6.207499998807907,
+        0.6999999940395355
+      ],
+      "vertex_start": 454,
+      "vertex_count": 8,
+      "face_start": 680,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_08/Leg_3",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -1.707499998807907,
+        7.392500001192093,
+        5.960464455334602e-09
+      ],
+      "max_m": [
+        -1.6425000011920927,
+        7.457499998807907,
+        0.6999999940395355
+      ],
+      "vertex_start": 462,
+      "vertex_count": 8,
+      "face_start": 692,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/table_08/Leg_4",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -2.357499998807907,
+        7.392500001192093,
+        5.960464455334602e-09
+      ],
+      "max_m": [
+        -2.2925000011920926,
+        7.457499998807907,
+        0.6999999940395355
+      ],
+      "vertex_start": 470,
+      "vertex_count": 8,
+      "face_start": 704,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_01/Seat",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -9.65,
+        -5.45,
+        0.419999999627471
+      ],
+      "max_m": [
+        -9.15,
+        -4.95,
+        0.47000000037252904
+      ],
+      "vertex_start": 478,
+      "vertex_count": 8,
+      "face_start": 716,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_01/Back",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -9.649999999329449,
+        -5.45,
+        0.46999999642372137
+      ],
+      "max_m": [
+        -9.590000000670553,
+        -4.95,
+        0.9000000035762787
+      ],
+      "vertex_start": 486,
+      "vertex_count": 8,
+      "face_start": 728,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_01/Leg_1",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -9.22250000089407,
+        -5.42250000089407,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -9.177499999105931,
+        -5.377499999105931,
+        0.41999999344348904
+      ],
+      "vertex_start": 494,
+      "vertex_count": 8,
+      "face_start": 740,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_01/Leg_2",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -9.62250000089407,
+        -5.42250000089407,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -9.57749999910593,
+        -5.377499999105931,
+        0.41999999344348904
+      ],
+      "vertex_start": 502,
+      "vertex_count": 8,
+      "face_start": 752,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_01/Leg_3",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -9.22250000089407,
+        -5.02250000089407,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -9.177499999105931,
+        -4.97749999910593,
+        0.41999999344348904
+      ],
+      "vertex_start": 510,
+      "vertex_count": 8,
+      "face_start": 764,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_01/Leg_4",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -9.62250000089407,
+        -5.02250000089407,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -9.57749999910593,
+        -4.97749999910593,
+        0.41999999344348904
+      ],
+      "vertex_start": 518,
+      "vertex_count": 8,
+      "face_start": 776,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_02/Seat",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -1.25,
+        -5.85,
+        0.419999999627471
+      ],
+      "max_m": [
+        -0.75,
+        -5.35,
+        0.47000000037252904
+      ],
+      "vertex_start": 526,
+      "vertex_count": 8,
+      "face_start": 788,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_02/Back",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -1.25,
+        -5.409999999329448,
+        0.46999999642372137
+      ],
+      "max_m": [
+        -0.75,
+        -5.350000000670552,
+        0.9000000035762787
+      ],
+      "vertex_start": 534,
+      "vertex_count": 8,
+      "face_start": 800,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_02/Leg_1",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -1.2225000008940696,
+        -5.8225000008940695,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -1.1774999991059303,
+        -5.77749999910593,
+        0.41999999344348904
+      ],
+      "vertex_start": 542,
+      "vertex_count": 8,
+      "face_start": 812,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_02/Leg_2",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -1.2225000008940696,
+        -5.422500000894069,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -1.1774999991059303,
+        -5.37749999910593,
+        0.41999999344348904
+      ],
+      "vertex_start": 550,
+      "vertex_count": 8,
+      "face_start": 824,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_02/Leg_3",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -0.8225000008940697,
+        -5.8225000008940695,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -0.7774999991059304,
+        -5.77749999910593,
+        0.41999999344348904
+      ],
+      "vertex_start": 558,
+      "vertex_count": 8,
+      "face_start": 836,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_02/Leg_4",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -0.8225000008940697,
+        -5.422500000894069,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -0.7774999991059304,
+        -5.37749999910593,
+        0.41999999344348904
+      ],
+      "vertex_start": 566,
+      "vertex_count": 8,
+      "face_start": 848,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_03/Seat",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        2.05,
+        6.15,
+        0.419999999627471
+      ],
+      "max_m": [
+        2.55,
+        6.65,
+        0.47000000037252904
+      ],
+      "vertex_start": 574,
+      "vertex_count": 8,
+      "face_start": 860,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_03/Back",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        2.4900000006705523,
+        6.15,
+        0.46999999642372137
+      ],
+      "max_m": [
+        2.5499999993294478,
+        6.65,
+        0.9000000035762787
+      ],
+      "vertex_start": 582,
+      "vertex_count": 8,
+      "face_start": 872,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_03/Leg_1",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        2.07749999910593,
+        6.577499999105931,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        2.1225000008940693,
+        6.62250000089407,
+        0.41999999344348904
+      ],
+      "vertex_start": 590,
+      "vertex_count": 8,
+      "face_start": 884,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_03/Leg_2",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        2.4774999991059303,
+        6.577499999105931,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        2.5225000008940697,
+        6.62250000089407,
+        0.41999999344348904
+      ],
+      "vertex_start": 598,
+      "vertex_count": 8,
+      "face_start": 896,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_03/Leg_3",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        2.07749999910593,
+        6.1774999991059305,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        2.1225000008940693,
+        6.22250000089407,
+        0.41999999344348904
+      ],
+      "vertex_start": 606,
+      "vertex_count": 8,
+      "face_start": 908,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_03/Leg_4",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        2.4774999991059303,
+        6.1774999991059305,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        2.5225000008940697,
+        6.22250000089407,
+        0.41999999344348904
+      ],
+      "vertex_start": 614,
+      "vertex_count": 8,
+      "face_start": 920,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_04/Seat",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        5.35,
+        4.55,
+        0.419999999627471
+      ],
+      "max_m": [
+        5.85,
+        5.05,
+        0.47000000037252904
+      ],
+      "vertex_start": 622,
+      "vertex_count": 8,
+      "face_start": 932,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_04/Back",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        5.350000000670552,
+        4.55,
+        0.46999999642372137
+      ],
+      "max_m": [
+        5.409999999329448,
+        5.05,
+        0.9000000035762787
+      ],
+      "vertex_start": 630,
+      "vertex_count": 8,
+      "face_start": 944,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_04/Leg_1",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        5.77749999910593,
+        4.57749999910593,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        5.8225000008940695,
+        4.622500000894069,
+        0.41999999344348904
+      ],
+      "vertex_start": 638,
+      "vertex_count": 8,
+      "face_start": 956,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_04/Leg_2",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        5.37749999910593,
+        4.57749999910593,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        5.422500000894069,
+        4.622500000894069,
+        0.41999999344348904
+      ],
+      "vertex_start": 646,
+      "vertex_count": 8,
+      "face_start": 968,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_04/Leg_3",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        5.77749999910593,
+        4.97749999910593,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        5.8225000008940695,
+        5.02250000089407,
+        0.41999999344348904
+      ],
+      "vertex_start": 654,
+      "vertex_count": 8,
+      "face_start": 980,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_04/Leg_4",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        5.37749999910593,
+        4.97749999910593,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        5.422500000894069,
+        5.02250000089407,
+        0.41999999344348904
+      ],
+      "vertex_start": 662,
+      "vertex_count": 8,
+      "face_start": 992,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_05/Seat",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -10.25,
+        1.25,
+        0.419999999627471
+      ],
+      "max_m": [
+        -9.75,
+        1.75,
+        0.47000000037252904
+      ],
+      "vertex_start": 670,
+      "vertex_count": 8,
+      "face_start": 1004,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_05/Back",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -10.249999999329448,
+        1.25,
+        0.46999999642372137
+      ],
+      "max_m": [
+        -10.190000000670553,
+        1.75,
+        0.9000000035762787
+      ],
+      "vertex_start": 678,
+      "vertex_count": 8,
+      "face_start": 1016,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_05/Leg_1",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -9.82250000089407,
+        1.2774999991059302,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -9.777499999105931,
+        1.3225000008940695,
+        0.41999999344348904
+      ],
+      "vertex_start": 686,
+      "vertex_count": 8,
+      "face_start": 1028,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_05/Leg_2",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -10.222500000894069,
+        1.2774999991059304,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -10.17749999910593,
+        1.3225000008940697,
+        0.41999999344348904
+      ],
+      "vertex_start": 694,
+      "vertex_count": 8,
+      "face_start": 1040,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_05/Leg_3",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -9.82250000089407,
+        1.6774999991059303,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -9.777499999105931,
+        1.7225000008940696,
+        0.41999999344348904
+      ],
+      "vertex_start": 702,
+      "vertex_count": 8,
+      "face_start": 1052,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_05/Leg_4",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -10.222500000894069,
+        1.6774999991059305,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -10.17749999910593,
+        1.7225000008940698,
+        0.41999999344348904
+      ],
+      "vertex_start": 710,
+      "vertex_count": 8,
+      "face_start": 1064,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_06/Seat",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        10.25,
+        -2.75,
+        0.419999999627471
+      ],
+      "max_m": [
+        10.75,
+        -2.25,
+        0.47000000037252904
+      ],
+      "vertex_start": 718,
+      "vertex_count": 8,
+      "face_start": 1076,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_06/Back",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        10.25,
+        -2.3099999993294476,
+        0.46999999642372137
+      ],
+      "max_m": [
+        10.75,
+        -2.250000000670552,
+        0.9000000035762787
+      ],
+      "vertex_start": 726,
+      "vertex_count": 8,
+      "face_start": 1088,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_06/Leg_1",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        10.277499999105931,
+        -2.72250000089407,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        10.32250000089407,
+        -2.6774999991059305,
+        0.41999999344348904
+      ],
+      "vertex_start": 734,
+      "vertex_count": 8,
+      "face_start": 1100,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_06/Leg_2",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        10.277499999105931,
+        -2.3225000008940695,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        10.32250000089407,
+        -2.27749999910593,
+        0.41999999344348904
+      ],
+      "vertex_start": 742,
+      "vertex_count": 8,
+      "face_start": 1112,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_06/Leg_3",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        10.67749999910593,
+        -2.72250000089407,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        10.722500000894069,
+        -2.6774999991059305,
+        0.41999999344348904
+      ],
+      "vertex_start": 750,
+      "vertex_count": 8,
+      "face_start": 1124,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_06/Leg_4",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        10.67749999910593,
+        -2.3225000008940695,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        10.722500000894069,
+        -2.27749999910593,
+        0.41999999344348904
+      ],
+      "vertex_start": 758,
+      "vertex_count": 8,
+      "face_start": 1136,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_07/Seat",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        1.75,
+        -3.75,
+        0.419999999627471
+      ],
+      "max_m": [
+        2.25,
+        -3.25,
+        0.47000000037252904
+      ],
+      "vertex_start": 766,
+      "vertex_count": 8,
+      "face_start": 1148,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_07/Back",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        1.7500000006705523,
+        -3.75,
+        0.46999999642372137
+      ],
+      "max_m": [
+        1.8099999993294478,
+        -3.25,
+        0.9000000035762787
+      ],
+      "vertex_start": 774,
+      "vertex_count": 8,
+      "face_start": 1160,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_07/Leg_1",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        2.1774999991059305,
+        -3.72250000089407,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        2.22250000089407,
+        -3.6774999991059305,
+        0.41999999344348904
+      ],
+      "vertex_start": 782,
+      "vertex_count": 8,
+      "face_start": 1172,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_07/Leg_2",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        1.7774999991059302,
+        -3.72250000089407,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        1.8225000008940695,
+        -3.6774999991059305,
+        0.41999999344348904
+      ],
+      "vertex_start": 790,
+      "vertex_count": 8,
+      "face_start": 1184,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_07/Leg_3",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        2.1774999991059305,
+        -3.3225000008940695,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        2.22250000089407,
+        -3.27749999910593,
+        0.41999999344348904
+      ],
+      "vertex_start": 798,
+      "vertex_count": 8,
+      "face_start": 1196,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_07/Leg_4",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        1.7774999991059304,
+        -3.3225000008940695,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        1.8225000008940697,
+        -3.27749999910593,
+        0.41999999344348904
+      ],
+      "vertex_start": 806,
+      "vertex_count": 8,
+      "face_start": 1208,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_08/Seat",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -6.25,
+        6.95,
+        0.419999999627471
+      ],
+      "max_m": [
+        -5.75,
+        7.45,
+        0.47000000037252904
+      ],
+      "vertex_start": 814,
+      "vertex_count": 8,
+      "face_start": 1220,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_08/Back",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -6.25,
+        7.390000000670552,
+        0.46999999642372137
+      ],
+      "max_m": [
+        -5.75,
+        7.449999999329448,
+        0.9000000035762787
+      ],
+      "vertex_start": 822,
+      "vertex_count": 8,
+      "face_start": 1232,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_08/Leg_1",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -6.22250000089407,
+        6.97749999910593,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -6.1774999991059305,
+        7.02250000089407,
+        0.41999999344348904
+      ],
+      "vertex_start": 830,
+      "vertex_count": 8,
+      "face_start": 1244,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_08/Leg_2",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -6.22250000089407,
+        7.377499999105931,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -6.1774999991059305,
+        7.42250000089407,
+        0.41999999344348904
+      ],
+      "vertex_start": 838,
+      "vertex_count": 8,
+      "face_start": 1256,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_08/Leg_3",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -5.8225000008940695,
+        6.97749999910593,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -5.77749999910593,
+        7.02250000089407,
+        0.41999999344348904
+      ],
+      "vertex_start": 846,
+      "vertex_count": 8,
+      "face_start": 1268,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_08/Leg_4",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -5.8225000008940695,
+        7.377499999105931,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -5.77749999910593,
+        7.42250000089407,
+        0.41999999344348904
+      ],
+      "vertex_start": 854,
+      "vertex_count": 8,
+      "face_start": 1280,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_09/Seat",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -12.25,
+        -3.75,
+        0.419999999627471
+      ],
+      "max_m": [
+        -11.75,
+        -3.25,
+        0.47000000037252904
+      ],
+      "vertex_start": 862,
+      "vertex_count": 8,
+      "face_start": 1292,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_09/Back",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -12.25,
+        -3.3099999993294476,
+        0.46999999642372137
+      ],
+      "max_m": [
+        -11.75,
+        -3.250000000670552,
+        0.9000000035762787
+      ],
+      "vertex_start": 870,
+      "vertex_count": 8,
+      "face_start": 1304,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_09/Leg_1",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -12.222500000894069,
+        -3.72250000089407,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -12.17749999910593,
+        -3.6774999991059305,
+        0.41999999344348904
+      ],
+      "vertex_start": 878,
+      "vertex_count": 8,
+      "face_start": 1316,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_09/Leg_2",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -12.222500000894069,
+        -3.3225000008940695,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -12.17749999910593,
+        -3.27749999910593,
+        0.41999999344348904
+      ],
+      "vertex_start": 886,
+      "vertex_count": 8,
+      "face_start": 1328,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_09/Leg_3",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -11.82250000089407,
+        -3.72250000089407,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -11.777499999105931,
+        -3.6774999991059305,
+        0.41999999344348904
+      ],
+      "vertex_start": 894,
+      "vertex_count": 8,
+      "face_start": 1340,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_09/Leg_4",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -11.82250000089407,
+        -3.3225000008940695,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -11.777499999105931,
+        -3.27749999910593,
+        0.41999999344348904
+      ],
+      "vertex_start": 902,
+      "vertex_count": 8,
+      "face_start": 1352,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_10/Seat",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -7.25,
+        -7.25,
+        0.419999999627471
+      ],
+      "max_m": [
+        -6.75,
+        -6.75,
+        0.47000000037252904
+      ],
+      "vertex_start": 910,
+      "vertex_count": 8,
+      "face_start": 1364,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_10/Back",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -7.2499999993294475,
+        -7.25,
+        0.46999999642372137
+      ],
+      "max_m": [
+        -7.190000000670552,
+        -6.75,
+        0.9000000035762787
+      ],
+      "vertex_start": 918,
+      "vertex_count": 8,
+      "face_start": 1376,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_10/Leg_1",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -6.8225000008940695,
+        -7.22250000089407,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -6.77749999910593,
+        -7.1774999991059305,
+        0.41999999344348904
+      ],
+      "vertex_start": 926,
+      "vertex_count": 8,
+      "face_start": 1388,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_10/Leg_2",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -7.22250000089407,
+        -7.22250000089407,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -7.1774999991059305,
+        -7.1774999991059305,
+        0.41999999344348904
+      ],
+      "vertex_start": 934,
+      "vertex_count": 8,
+      "face_start": 1400,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_10/Leg_3",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -6.8225000008940695,
+        -6.8225000008940695,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -6.77749999910593,
+        -6.77749999910593,
+        0.41999999344348904
+      ],
+      "vertex_start": 942,
+      "vertex_count": 8,
+      "face_start": 1412,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_10/Leg_4",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -7.22250000089407,
+        -6.8225000008940695,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -7.1774999991059305,
+        -6.77749999910593,
+        0.41999999344348904
+      ],
+      "vertex_start": 950,
+      "vertex_count": 8,
+      "face_start": 1424,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_11/Seat",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -3.25,
+        -6.75,
+        0.419999999627471
+      ],
+      "max_m": [
+        -2.75,
+        -6.25,
+        0.47000000037252904
+      ],
+      "vertex_start": 958,
+      "vertex_count": 8,
+      "face_start": 1436,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_11/Back",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -3.25,
+        -6.309999999329448,
+        0.46999999642372137
+      ],
+      "max_m": [
+        -2.75,
+        -6.2500000006705525,
+        0.9000000035762787
+      ],
+      "vertex_start": 966,
+      "vertex_count": 8,
+      "face_start": 1448,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_11/Leg_1",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -3.22250000089407,
+        -6.72250000089407,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -3.1774999991059305,
+        -6.6774999991059305,
+        0.41999999344348904
+      ],
+      "vertex_start": 974,
+      "vertex_count": 8,
+      "face_start": 1460,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_11/Leg_2",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -3.22250000089407,
+        -6.3225000008940695,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -3.1774999991059305,
+        -6.27749999910593,
+        0.41999999344348904
+      ],
+      "vertex_start": 982,
+      "vertex_count": 8,
+      "face_start": 1472,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_11/Leg_3",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -2.8225000008940695,
+        -6.72250000089407,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -2.77749999910593,
+        -6.6774999991059305,
+        0.41999999344348904
+      ],
+      "vertex_start": 990,
+      "vertex_count": 8,
+      "face_start": 1484,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_11/Leg_4",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -2.8225000008940695,
+        -6.3225000008940695,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -2.77749999910593,
+        -6.27749999910593,
+        0.41999999344348904
+      ],
+      "vertex_start": 998,
+      "vertex_count": 8,
+      "face_start": 1496,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_12/Seat",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -0.25000000000000006,
+        -1.75,
+        0.419999999627471
+      ],
+      "max_m": [
+        0.25000000000000006,
+        -1.25,
+        0.47000000037252904
+      ],
+      "vertex_start": 1006,
+      "vertex_count": 8,
+      "face_start": 1508,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_12/Back",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -0.2499999993294478,
+        -1.75,
+        0.46999999642372137
+      ],
+      "max_m": [
+        -0.1900000006705522,
+        -1.25,
+        0.9000000035762787
+      ],
+      "vertex_start": 1014,
+      "vertex_count": 8,
+      "face_start": 1520,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_12/Leg_1",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        0.17749999910593028,
+        -1.7225000008940698,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        0.22250000089406963,
+        -1.6774999991059305,
+        0.41999999344348904
+      ],
+      "vertex_start": 1022,
+      "vertex_count": 8,
+      "face_start": 1532,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_12/Leg_2",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -0.22250000089406974,
+        -1.7225000008940696,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -0.1774999991059304,
+        -1.6774999991059303,
+        0.41999999344348904
+      ],
+      "vertex_start": 1030,
+      "vertex_count": 8,
+      "face_start": 1544,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_12/Leg_3",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        0.1774999991059304,
+        -1.3225000008940697,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        0.22250000089406974,
+        -1.2774999991059304,
+        0.41999999344348904
+      ],
+      "vertex_start": 1038,
+      "vertex_count": 8,
+      "face_start": 1556,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_12/Leg_4",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -0.22250000089406963,
+        -1.3225000008940695,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -0.17749999910593028,
+        -1.2774999991059302,
+        0.41999999344348904
+      ],
+      "vertex_start": 1046,
+      "vertex_count": 8,
+      "face_start": 1568,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_13/Seat",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        3.75,
+        -7.25,
+        0.419999999627471
+      ],
+      "max_m": [
+        4.25,
+        -6.75,
+        0.47000000037252904
+      ],
+      "vertex_start": 1054,
+      "vertex_count": 8,
+      "face_start": 1580,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_13/Back",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        3.75,
+        -6.809999999329448,
+        0.46999999642372137
+      ],
+      "max_m": [
+        4.25,
+        -6.7500000006705525,
+        0.9000000035762787
+      ],
+      "vertex_start": 1062,
+      "vertex_count": 8,
+      "face_start": 1592,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_13/Leg_1",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        3.77749999910593,
+        -7.22250000089407,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        3.8225000008940695,
+        -7.1774999991059305,
+        0.41999999344348904
+      ],
+      "vertex_start": 1070,
+      "vertex_count": 8,
+      "face_start": 1604,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_13/Leg_2",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        3.77749999910593,
+        -6.8225000008940695,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        3.8225000008940695,
+        -6.77749999910593,
+        0.41999999344348904
+      ],
+      "vertex_start": 1078,
+      "vertex_count": 8,
+      "face_start": 1616,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_13/Leg_3",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        4.1774999991059305,
+        -7.22250000089407,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        4.22250000089407,
+        -7.1774999991059305,
+        0.41999999344348904
+      ],
+      "vertex_start": 1086,
+      "vertex_count": 8,
+      "face_start": 1628,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_13/Leg_4",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        4.1774999991059305,
+        -6.8225000008940695,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        4.22250000089407,
+        -6.77749999910593,
+        0.41999999344348904
+      ],
+      "vertex_start": 1094,
+      "vertex_count": 8,
+      "face_start": 1640,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_14/Seat",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        7.75,
+        -1.25,
+        0.419999999627471
+      ],
+      "max_m": [
+        8.25,
+        -0.75,
+        0.47000000037252904
+      ],
+      "vertex_start": 1102,
+      "vertex_count": 8,
+      "face_start": 1652,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_14/Back",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        7.7500000006705525,
+        -1.25,
+        0.46999999642372137
+      ],
+      "max_m": [
+        7.809999999329448,
+        -0.75,
+        0.9000000035762787
+      ],
+      "vertex_start": 1110,
+      "vertex_count": 8,
+      "face_start": 1664,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_14/Leg_1",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        8.17749999910593,
+        -1.2225000008940698,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        8.222500000894069,
+        -1.1774999991059305,
+        0.41999999344348904
+      ],
+      "vertex_start": 1118,
+      "vertex_count": 8,
+      "face_start": 1676,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_14/Leg_2",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        7.77749999910593,
+        -1.2225000008940696,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        7.8225000008940695,
+        -1.1774999991059303,
+        0.41999999344348904
+      ],
+      "vertex_start": 1126,
+      "vertex_count": 8,
+      "face_start": 1688,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_14/Leg_3",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        8.17749999910593,
+        -0.8225000008940697,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        8.222500000894069,
+        -0.7774999991059304,
+        0.41999999344348904
+      ],
+      "vertex_start": 1134,
+      "vertex_count": 8,
+      "face_start": 1700,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_14/Leg_4",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        7.77749999910593,
+        -0.8225000008940696,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        7.8225000008940695,
+        -0.7774999991059303,
+        0.41999999344348904
+      ],
+      "vertex_start": 1142,
+      "vertex_count": 8,
+      "face_start": 1712,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_15/Seat",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        10.25,
+        6.25,
+        0.419999999627471
+      ],
+      "max_m": [
+        10.75,
+        6.75,
+        0.47000000037252904
+      ],
+      "vertex_start": 1150,
+      "vertex_count": 8,
+      "face_start": 1724,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_15/Back",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        10.25,
+        6.690000000670552,
+        0.46999999642372137
+      ],
+      "max_m": [
+        10.75,
+        6.7499999993294475,
+        0.9000000035762787
+      ],
+      "vertex_start": 1158,
+      "vertex_count": 8,
+      "face_start": 1736,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_15/Leg_1",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        10.277499999105931,
+        6.27749999910593,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        10.32250000089407,
+        6.3225000008940695,
+        0.41999999344348904
+      ],
+      "vertex_start": 1166,
+      "vertex_count": 8,
+      "face_start": 1748,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_15/Leg_2",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        10.277499999105931,
+        6.6774999991059305,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        10.32250000089407,
+        6.72250000089407,
+        0.41999999344348904
+      ],
+      "vertex_start": 1174,
+      "vertex_count": 8,
+      "face_start": 1760,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_15/Leg_3",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        10.67749999910593,
+        6.27749999910593,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        10.722500000894069,
+        6.3225000008940695,
+        0.41999999344348904
+      ],
+      "vertex_start": 1182,
+      "vertex_count": 8,
+      "face_start": 1772,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_15/Leg_4",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        10.67749999910593,
+        6.6774999991059305,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        10.722500000894069,
+        6.72250000089407,
+        0.41999999344348904
+      ],
+      "vertex_start": 1190,
+      "vertex_count": 8,
+      "face_start": 1784,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_16/Seat",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -10.75,
+        6.75,
+        0.419999999627471
+      ],
+      "max_m": [
+        -10.25,
+        7.25,
+        0.47000000037252904
+      ],
+      "vertex_start": 1198,
+      "vertex_count": 8,
+      "face_start": 1796,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_16/Back",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -10.749999999329448,
+        6.75,
+        0.46999999642372137
+      ],
+      "max_m": [
+        -10.690000000670553,
+        7.25,
+        0.9000000035762787
+      ],
+      "vertex_start": 1206,
+      "vertex_count": 8,
+      "face_start": 1808,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.550000011920929
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_16/Leg_1",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -10.32250000089407,
+        6.77749999910593,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -10.277499999105931,
+        6.8225000008940695,
+        0.41999999344348904
+      ],
+      "vertex_start": 1214,
+      "vertex_count": 8,
+      "face_start": 1820,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_16/Leg_2",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -10.722500000894069,
+        6.77749999910593,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -10.67749999910593,
+        6.8225000008940695,
+        0.41999999344348904
+      ],
+      "vertex_start": 1222,
+      "vertex_count": 8,
+      "face_start": 1832,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_16/Leg_3",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -10.32250000089407,
+        7.1774999991059305,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -10.277499999105931,
+        7.22250000089407,
+        0.41999999344348904
+      ],
+      "vertex_start": 1230,
+      "vertex_count": 8,
+      "face_start": 1844,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/Furniture/chair_16/Leg_4",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -10.722500000894069,
+        7.1774999991059305,
+        6.5565109175214076e-09
+      ],
+      "max_m": [
+        -10.67749999910593,
+        7.22250000089407,
+        0.41999999344348904
+      ],
+      "vertex_start": 1238,
+      "vertex_count": 8,
+      "face_start": 1856,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.20000000298023224,
+        0.2199999988079071,
+        0.23999999463558197
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/staircase_extra_01/Staircase/L1",
+      "source_type": "Mesh",
+      "role": "obstacle",
+      "min_m": [
+        -1.5,
+        2.5000000000000004,
+        0.0
+      ],
+      "max_m": [
+        -0.10000000000000009,
+        2.8000000000000003,
+        0.15
+      ],
+      "vertex_start": 1246,
+      "vertex_count": 8,
+      "face_start": 1868,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/staircase_extra_01/Staircase/L2",
+      "source_type": "Mesh",
+      "role": "obstacle",
+      "min_m": [
+        -1.5,
+        2.6553553797957714,
+        -2.7755575615628914e-17
+      ],
+      "max_m": [
+        -0.10000000000000009,
+        2.9553553797957712,
+        0.29999999999999993
+      ],
+      "vertex_start": 1254,
+      "vertex_count": 8,
+      "face_start": 1880,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/staircase_extra_01/Staircase/L3",
+      "source_type": "Mesh",
+      "role": "obstacle",
+      "min_m": [
+        -1.5,
+        2.8000000000000003,
+        0.0
+      ],
+      "max_m": [
+        -0.10000000000000009,
+        3.1,
+        0.45
+      ],
+      "vertex_start": 1262,
+      "vertex_count": 8,
+      "face_start": 1892,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/staircase_extra_01/Staircase/R3",
+      "source_type": "Mesh",
+      "role": "obstacle",
+      "min_m": [
+        -1.5,
+        4.3,
+        0.0
+      ],
+      "max_m": [
+        -0.10000000000000009,
+        4.6000000000000005,
+        0.45
+      ],
+      "vertex_start": 1270,
+      "vertex_count": 8,
+      "face_start": 1904,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/staircase_extra_01/Staircase/R2",
+      "source_type": "Mesh",
+      "role": "obstacle",
+      "min_m": [
+        -1.5,
+        4.6,
+        0.0
+      ],
+      "max_m": [
+        -0.10000000000000009,
+        4.9,
+        0.3
+      ],
+      "vertex_start": 1278,
+      "vertex_count": 8,
+      "face_start": 1916,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/staircase_extra_01/Staircase/R1",
+      "source_type": "Mesh",
+      "role": "obstacle",
+      "min_m": [
+        -1.5,
+        4.9,
+        0.0
+      ],
+      "max_m": [
+        -0.10000000000000009,
+        5.200000000000001,
+        0.15
+      ],
+      "vertex_start": 1286,
+      "vertex_count": 8,
+      "face_start": 1928,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/staircase_extra_01/Staircase/platformtop",
+      "source_type": "Mesh",
+      "role": "obstacle",
+      "min_m": [
+        -1.5,
+        3.1,
+        0.0
+      ],
+      "max_m": [
+        -0.10000000000000009,
+        4.3,
+        0.6
+      ],
+      "vertex_start": 1294,
+      "vertex_count": 8,
+      "face_start": 1940,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/staircase_extra_02/Staircase/L1",
+      "source_type": "Mesh",
+      "role": "obstacle",
+      "min_m": [
+        3.8,
+        0.6,
+        0.0
+      ],
+      "max_m": [
+        5.2,
+        0.9,
+        0.15
+      ],
+      "vertex_start": 1302,
+      "vertex_count": 8,
+      "face_start": 1952,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/staircase_extra_02/Staircase/L2",
+      "source_type": "Mesh",
+      "role": "obstacle",
+      "min_m": [
+        3.8,
+        0.755355379795771,
+        -2.7755575615628914e-17
+      ],
+      "max_m": [
+        5.2,
+        1.055355379795771,
+        0.29999999999999993
+      ],
+      "vertex_start": 1310,
+      "vertex_count": 8,
+      "face_start": 1964,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/staircase_extra_02/Staircase/L3",
+      "source_type": "Mesh",
+      "role": "obstacle",
+      "min_m": [
+        3.8,
+        0.9,
+        0.0
+      ],
+      "max_m": [
+        5.2,
+        1.2,
+        0.45
+      ],
+      "vertex_start": 1318,
+      "vertex_count": 8,
+      "face_start": 1976,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/staircase_extra_02/Staircase/R3",
+      "source_type": "Mesh",
+      "role": "obstacle",
+      "min_m": [
+        3.8,
+        2.4,
+        0.0
+      ],
+      "max_m": [
+        5.2,
+        2.6999999999999997,
+        0.45
+      ],
+      "vertex_start": 1326,
+      "vertex_count": 8,
+      "face_start": 1988,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/staircase_extra_02/Staircase/R2",
+      "source_type": "Mesh",
+      "role": "obstacle",
+      "min_m": [
+        3.8,
+        2.7,
+        0.0
+      ],
+      "max_m": [
+        5.2,
+        3.0,
+        0.3
+      ],
+      "vertex_start": 1334,
+      "vertex_count": 8,
+      "face_start": 2000,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/staircase_extra_02/Staircase/R1",
+      "source_type": "Mesh",
+      "role": "obstacle",
+      "min_m": [
+        3.8,
+        3.0000000000000004,
+        0.0
+      ],
+      "max_m": [
+        5.2,
+        3.3000000000000003,
+        0.15
+      ],
+      "vertex_start": 1342,
+      "vertex_count": 8,
+      "face_start": 2012,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/staircase_extra_02/Staircase/platformtop",
+      "source_type": "Mesh",
+      "role": "obstacle",
+      "min_m": [
+        3.8,
+        1.2000000000000002,
+        0.0
+      ],
+      "max_m": [
+        5.2,
+        2.4,
+        0.6
+      ],
+      "vertex_start": 1350,
+      "vertex_count": 8,
+      "face_start": 2024,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/stair_platform_ramp_extra_01/Step_20cm",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -8.665685425,
+        -4.5,
+        0.0
+      ],
+      "max_m": [
+        -8.265685425000001,
+        -3.0999999999999996,
+        0.2
+      ],
+      "vertex_start": 1358,
+      "vertex_count": 8,
+      "face_start": 2036,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.6499999761581421,
+        0.699999988079071,
+        0.7599999904632568
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/stair_platform_ramp_extra_01/TopPlatform_40cm",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        -8.265685425,
+        -4.5,
+        0.0
+      ],
+      "max_m": [
+        -7.465685424999999,
+        -3.0999999999999996,
+        0.4
+      ],
+      "vertex_start": 1366,
+      "vertex_count": 8,
+      "face_start": 2048,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.5299999713897705,
+        0.6700000166893005,
+        0.8199999928474426
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/stair_platform_ramp_extra_01/Ramp_120cm_slope",
+      "source_type": "Mesh",
+      "role": "obstacle",
+      "min_m": [
+        -7.465685423463583,
+        -4.499999988079071,
+        0.0
+      ],
+      "max_m": [
+        -6.334314584732056,
+        -3.1000000119209288,
+        0.4000000059604645
+      ],
+      "vertex_start": 1374,
+      "vertex_count": 6,
+      "face_start": 2060,
+      "face_count": 8,
+      "transition_axis": 0,
+      "display_color": [
+        0.7699999809265137,
+        0.6700000166893005,
+        0.5299999713897705
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 5,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/stair_platform_ramp_extra_02/Step_20cm",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        6.334314575,
+        5.6,
+        0.0
+      ],
+      "max_m": [
+        6.734314575,
+        7.0,
+        0.2
+      ],
+      "vertex_start": 1380,
+      "vertex_count": 8,
+      "face_start": 2068,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.6499999761581421,
+        0.699999988079071,
+        0.7599999904632568
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/stair_platform_ramp_extra_02/TopPlatform_40cm",
+      "source_type": "Cube",
+      "role": "obstacle",
+      "min_m": [
+        6.734314575,
+        5.6,
+        0.0
+      ],
+      "max_m": [
+        7.534314575000001,
+        7.0,
+        0.4
+      ],
+      "vertex_start": 1388,
+      "vertex_count": 8,
+      "face_start": 2080,
+      "face_count": 12,
+      "transition_axis": 0,
+      "display_color": [
+        0.5299999713897705,
+        0.6700000166893005,
+        0.8199999928474426
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 6,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    },
+    {
+      "prim": "/Room/stair_platform_ramp_extra_02/Ramp_120cm_slope",
+      "source_type": "Mesh",
+      "role": "obstacle",
+      "min_m": [
+        7.534314576536417,
+        5.600000011920929,
+        0.0
+      ],
+      "max_m": [
+        8.665685415267944,
+        6.999999988079071,
+        0.4000000059604645
+      ],
+      "vertex_start": 1396,
+      "vertex_count": 6,
+      "face_start": 2092,
+      "face_count": 8,
+      "transition_axis": 0,
+      "display_color": [
+        0.7699999809265137,
+        0.6700000166893005,
+        0.5299999713897705
+      ],
+      "original_collision_api": true,
+      "original_collision_enabled": true,
+      "static_collision": true,
+      "collision_added_or_enabled": false,
+      "negative_transform": false,
+      "orientation_flip": false,
+      "winding_repaired_triangles": 0,
+      "watertight": true,
+      "convex_polygons": 5,
+      "concave_polygons": 0,
+      "forced_bypass": true
+    }
+  ],
+  "collision_repairs": [
+    "/Room/cube1/Cube1",
+    "/Room/cube2/Cube1",
+    "/Room/cube1_01/Cube1",
+    "/Room/cube2_01/Cube1",
+    "/Room/cube2_02/Cube1"
+  ],
+  "render_collision_share_identical_triangles": true,
+  "geometry_sha256": "b851ddf803bbed9dbdcf06f3a65d7502b820dddaa554a67f2a1b26aeace1df8f",
+  "grid_sha256": "ae7aae924af45207c1e9c5b0328d2f4d8209d56b947cc8e6c60d5e365da61b9e",
+  "scene_id": "lab_room_compact_spread4e",
+  "task_mode": "avoidance_only",
+  "force_bypass_prims": [
+    "/Room/Furniture/chair_01/Back",
+    "/Room/Furniture/chair_01/Leg_1",
+    "/Room/Furniture/chair_01/Leg_2",
+    "/Room/Furniture/chair_01/Leg_3",
+    "/Room/Furniture/chair_01/Leg_4",
+    "/Room/Furniture/chair_01/Seat",
+    "/Room/Furniture/chair_02/Back",
+    "/Room/Furniture/chair_02/Leg_1",
+    "/Room/Furniture/chair_02/Leg_2",
+    "/Room/Furniture/chair_02/Leg_3",
+    "/Room/Furniture/chair_02/Leg_4",
+    "/Room/Furniture/chair_02/Seat",
+    "/Room/Furniture/chair_03/Back",
+    "/Room/Furniture/chair_03/Leg_1",
+    "/Room/Furniture/chair_03/Leg_2",
+    "/Room/Furniture/chair_03/Leg_3",
+    "/Room/Furniture/chair_03/Leg_4",
+    "/Room/Furniture/chair_03/Seat",
+    "/Room/Furniture/chair_04/Back",
+    "/Room/Furniture/chair_04/Leg_1",
+    "/Room/Furniture/chair_04/Leg_2",
+    "/Room/Furniture/chair_04/Leg_3",
+    "/Room/Furniture/chair_04/Leg_4",
+    "/Room/Furniture/chair_04/Seat",
+    "/Room/Furniture/chair_05/Back",
+    "/Room/Furniture/chair_05/Leg_1",
+    "/Room/Furniture/chair_05/Leg_2",
+    "/Room/Furniture/chair_05/Leg_3",
+    "/Room/Furniture/chair_05/Leg_4",
+    "/Room/Furniture/chair_05/Seat",
+    "/Room/Furniture/chair_06/Back",
+    "/Room/Furniture/chair_06/Leg_1",
+    "/Room/Furniture/chair_06/Leg_2",
+    "/Room/Furniture/chair_06/Leg_3",
+    "/Room/Furniture/chair_06/Leg_4",
+    "/Room/Furniture/chair_06/Seat",
+    "/Room/Furniture/chair_07/Back",
+    "/Room/Furniture/chair_07/Leg_1",
+    "/Room/Furniture/chair_07/Leg_2",
+    "/Room/Furniture/chair_07/Leg_3",
+    "/Room/Furniture/chair_07/Leg_4",
+    "/Room/Furniture/chair_07/Seat",
+    "/Room/Furniture/chair_08/Back",
+    "/Room/Furniture/chair_08/Leg_1",
+    "/Room/Furniture/chair_08/Leg_2",
+    "/Room/Furniture/chair_08/Leg_3",
+    "/Room/Furniture/chair_08/Leg_4",
+    "/Room/Furniture/chair_08/Seat",
+    "/Room/Furniture/chair_09/Back",
+    "/Room/Furniture/chair_09/Leg_1",
+    "/Room/Furniture/chair_09/Leg_2",
+    "/Room/Furniture/chair_09/Leg_3",
+    "/Room/Furniture/chair_09/Leg_4",
+    "/Room/Furniture/chair_09/Seat",
+    "/Room/Furniture/chair_10/Back",
+    "/Room/Furniture/chair_10/Leg_1",
+    "/Room/Furniture/chair_10/Leg_2",
+    "/Room/Furniture/chair_10/Leg_3",
+    "/Room/Furniture/chair_10/Leg_4",
+    "/Room/Furniture/chair_10/Seat",
+    "/Room/Furniture/chair_11/Back",
+    "/Room/Furniture/chair_11/Leg_1",
+    "/Room/Furniture/chair_11/Leg_2",
+    "/Room/Furniture/chair_11/Leg_3",
+    "/Room/Furniture/chair_11/Leg_4",
+    "/Room/Furniture/chair_11/Seat",
+    "/Room/Furniture/chair_12/Back",
+    "/Room/Furniture/chair_12/Leg_1",
+    "/Room/Furniture/chair_12/Leg_2",
+    "/Room/Furniture/chair_12/Leg_3",
+    "/Room/Furniture/chair_12/Leg_4",
+    "/Room/Furniture/chair_12/Seat",
+    "/Room/Furniture/chair_13/Back",
+    "/Room/Furniture/chair_13/Leg_1",
+    "/Room/Furniture/chair_13/Leg_2",
+    "/Room/Furniture/chair_13/Leg_3",
+    "/Room/Furniture/chair_13/Leg_4",
+    "/Room/Furniture/chair_13/Seat",
+    "/Room/Furniture/chair_14/Back",
+    "/Room/Furniture/chair_14/Leg_1",
+    "/Room/Furniture/chair_14/Leg_2",
+    "/Room/Furniture/chair_14/Leg_3",
+    "/Room/Furniture/chair_14/Leg_4",
+    "/Room/Furniture/chair_14/Seat",
+    "/Room/Furniture/chair_15/Back",
+    "/Room/Furniture/chair_15/Leg_1",
+    "/Room/Furniture/chair_15/Leg_2",
+    "/Room/Furniture/chair_15/Leg_3",
+    "/Room/Furniture/chair_15/Leg_4",
+    "/Room/Furniture/chair_15/Seat",
+    "/Room/Furniture/chair_16/Back",
+    "/Room/Furniture/chair_16/Leg_1",
+    "/Room/Furniture/chair_16/Leg_2",
+    "/Room/Furniture/chair_16/Leg_3",
+    "/Room/Furniture/chair_16/Leg_4",
+    "/Room/Furniture/chair_16/Seat",
+    "/Room/Furniture/table_01/Leg_1",
+    "/Room/Furniture/table_01/Leg_2",
+    "/Room/Furniture/table_01/Leg_3",
+    "/Room/Furniture/table_01/Leg_4",
+    "/Room/Furniture/table_01/Top",
+    "/Room/Furniture/table_02/Leg_1",
+    "/Room/Furniture/table_02/Leg_2",
+    "/Room/Furniture/table_02/Leg_3",
+    "/Room/Furniture/table_02/Leg_4",
+    "/Room/Furniture/table_02/Top",
+    "/Room/Furniture/table_03/Leg_1",
+    "/Room/Furniture/table_03/Leg_2",
+    "/Room/Furniture/table_03/Leg_3",
+    "/Room/Furniture/table_03/Leg_4",
+    "/Room/Furniture/table_03/Top",
+    "/Room/Furniture/table_04/Leg_1",
+    "/Room/Furniture/table_04/Leg_2",
+    "/Room/Furniture/table_04/Leg_3",
+    "/Room/Furniture/table_04/Leg_4",
+    "/Room/Furniture/table_04/Top",
+    "/Room/Furniture/table_05/Leg_1",
+    "/Room/Furniture/table_05/Leg_2",
+    "/Room/Furniture/table_05/Leg_3",
+    "/Room/Furniture/table_05/Leg_4",
+    "/Room/Furniture/table_05/Top",
+    "/Room/Furniture/table_06/Leg_1",
+    "/Room/Furniture/table_06/Leg_2",
+    "/Room/Furniture/table_06/Leg_3",
+    "/Room/Furniture/table_06/Leg_4",
+    "/Room/Furniture/table_06/Top",
+    "/Room/Furniture/table_07/Leg_1",
+    "/Room/Furniture/table_07/Leg_2",
+    "/Room/Furniture/table_07/Leg_3",
+    "/Room/Furniture/table_07/Leg_4",
+    "/Room/Furniture/table_07/Top",
+    "/Room/Furniture/table_08/Leg_1",
+    "/Room/Furniture/table_08/Leg_2",
+    "/Room/Furniture/table_08/Leg_3",
+    "/Room/Furniture/table_08/Leg_4",
+    "/Room/Furniture/table_08/Top",
+    "/Room/stair_platform_ramp/Ramp_120cm_slope",
+    "/Room/stair_platform_ramp/Step_20cm",
+    "/Room/stair_platform_ramp/TopPlatform_40cm",
+    "/Room/stair_platform_ramp_extra_01/Ramp_120cm_slope",
+    "/Room/stair_platform_ramp_extra_01/Step_20cm",
+    "/Room/stair_platform_ramp_extra_01/TopPlatform_40cm",
+    "/Room/stair_platform_ramp_extra_02/Ramp_120cm_slope",
+    "/Room/stair_platform_ramp_extra_02/Step_20cm",
+    "/Room/stair_platform_ramp_extra_02/TopPlatform_40cm",
+    "/Room/staircase/Staircase/L1",
+    "/Room/staircase/Staircase/L2",
+    "/Room/staircase/Staircase/L3",
+    "/Room/staircase/Staircase/R1",
+    "/Room/staircase/Staircase/R2",
+    "/Room/staircase/Staircase/R3",
+    "/Room/staircase/Staircase/platformtop",
+    "/Room/staircase_extra_01/Staircase/L1",
+    "/Room/staircase_extra_01/Staircase/L2",
+    "/Room/staircase_extra_01/Staircase/L3",
+    "/Room/staircase_extra_01/Staircase/R1",
+    "/Room/staircase_extra_01/Staircase/R2",
+    "/Room/staircase_extra_01/Staircase/R3",
+    "/Room/staircase_extra_01/Staircase/platformtop",
+    "/Room/staircase_extra_02/Staircase/L1",
+    "/Room/staircase_extra_02/Staircase/L2",
+    "/Room/staircase_extra_02/Staircase/L3",
+    "/Room/staircase_extra_02/Staircase/R1",
+    "/Room/staircase_extra_02/Staircase/R2",
+    "/Room/staircase_extra_02/Staircase/R3",
+    "/Room/staircase_extra_02/Staircase/platformtop"
+  ],
+  "original_scene_geometry_sha256": "4b8d113433f2d1f4f0f9d51cf5abd9f38caf2bc7752b597cd6e67052cc3c3c6f"
+}
